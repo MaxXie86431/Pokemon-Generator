@@ -1,0 +1,1025 @@
+Name,Type 1,Type 2,Description,Image Path
+Bulbasaur,Grass,Poison,"small, quadrupedal amphibian Pokémon that has blue-green skin with darker patches",images/Bulbasaur.png
+Ivysaur,Grass,Poison,quadrupedal amphibian Pokémon that has blue-green skin with darker patches,images/Ivysaur.png
+Venusaur,Grass,Poison,"squat, quadrupedal amphibian Pokémon with bumpy, blue-green skin",images/Venusaur.png
+Charmander,Fire,None,"bipedal, reptilian Pokémon with a primarily orange body and blue eyes",images/Charmander.png
+Charmeleon,Fire,None,"bipedal, reptilian Pokémon ",images/Charmeleon.png
+Bulbasaur,Grass,Poison,"small, quadrupedal amphibian Pokémon that has blue-green skin with darker patches",images/Bulbasaur.png
+Ivysaur,Grass,Poison,quadrupedal amphibian Pokémon that has blue-green skin with darker patches,images/Ivysaur.png
+Venusaur,Grass,Poison,"squat, quadrupedal amphibian Pokémon with bumpy, blue-green skin",images/Venusaur.png
+Charmander,Fire,None,"bipedal, reptilian Pokémon with a primarily orange body and blue eyes",images/Charmander.png
+Charmeleon,Fire,None,"bipedal, reptilian Pokémon ",images/Charmeleon.png
+Charizard,Fire,Flying,"draconic , bipedal Pokémon ",images/Charizard.png
+Squirtle,Water,None,small reptilian Pokémon that resembles a light-blue turtle ,images/Squirtle.png
+Wartortle,Water,None,"bipedal, indigo reptilian Pokémon similar to a turtle ",images/Wartortle.png
+Blastoise,Water,None,"large, bipedal turtle Pokémon ",images/Blastoise.png
+Caterpie,Bug,None,insect Pokémon that resembles a green caterpillar with a yellow underside and teardrop-shaped tail,images/Caterpie.png
+Metapod,Bug,None,insect Pokémon that resembles a green chrysalis ,images/Metapod.png
+Butterfree,Bug,Flying,lepidopteran insect Pokémon which resembles a vaguely anthropomorphic butterfly with a purple body,images/Butterfree.png
+Weedle,Bug,Poison,larval insect Pokémon with a segmented body ranging in color from yellow to reddish-brown,images/Weedle.png
+Kakuna,Bug,Poison,"yellow, insect cocoon-like Pokémon ",images/Kakuna.png
+Beedrill,Bug,Poison,"insect Pokémon which mostly resembles a bipedal, yellow wasp",images/Beedrill.png
+Pidgey,Normal,Flying,"small, plump-bodied avian Pokémon ",images/Pidgey.png
+Pidgeotto,Normal,Flying,raptor -like avian Pokémon ,images/Pidgeotto.png
+Pidgeot,Normal,Flying,"avian Pokémon with large wings, sharp talons, and a short, hooked beak",images/Pidgeot.png
+Rattata,Normal,None,"small, quadrupedal rodent Pokémon ",images/Rattata.png
+Raticate,Normal,None,"large, rodent -like Pokémon ",images/Raticate.png
+Spearow,Normal,Flying,avian Pokémon that is very small,images/Spearow.png
+Fearow,Normal,Flying,"large, mostly brown avian Pokémon with a vulturine neck and broad, powerful wings",images/Fearow.png
+Ekans,Poison,None,"purple, serpentine Pokémon ",images/Ekans.png
+Arbok,Poison,None,serpentine Pokémon that resembles a cobra ,images/Arbok.png
+Pikachu,Electric,None,"short, chubby rodent Pokémon ",images/Pikachu.png
+Raichu,Electric,None,"bipedal, rodent -like Pokémon ",images/Raichu.png
+Sandshrew,Ground,None,bipedal pholidote Pokémon (though it runs on all fours in Pokémon the Series ) [ 1 ] ,images/Sandshrew.png
+Sandslash,Ground,None,"bipedal, ground-dwelling pholidote Pokémon ",images/Sandslash.png
+Nidoran♀,Poison,None,"small, quadrupedal, mammalian Pokémon ",images/Nidoran♀.png
+Nidorina,Poison,None,"quadrupedal, sky-blue mammalian Pokémon with dark-blue patches",images/Nidorina.png
+Nidoqueen,Poison,Ground,"large, bipedal blue mammalian Pokémon with distinct reptilian features",images/Nidoqueen.png
+Nidoran♂,Poison,None,"small, quadrupedal, mammalian Pokémon ",images/Nidoran♂.png
+Nidorino,Poison,None,"light-purple, quadrupedal mammalian Pokémon ",images/Nidorino.png
+Nidoking,Poison,Ground,"large, bipedal, purple mammalian Pokémon with distinct reptilian features",images/Nidoking.png
+Clefairy,Fairy,None,"bipedal, pink Pokémon with a chubby, vaguely star-shaped body",images/Clefairy.png
+Clefable,Fairy,None,"tall, pink Pokémon with a vaguely star-shaped body",images/Clefable.png
+Vulpix,Fire,None,"small, quadrupedal, canine Pokémon ",images/Vulpix.png
+Ninetales,Fire,None,"quadrupedal canine Pokémon covered in thick, luxurious golden-white fur",images/Ninetales.png
+Jigglypuff,Normal,Fairy,pink Pokémon with a spherical body,images/Jigglypuff.png
+Wigglytuff,Normal,Fairy,"balloon -like Pokémon with leporine features, a bean-shaped body and stubby arms and legs",images/Wigglytuff.png
+Zubat,Poison,Flying,"blue, chiropteran Pokémon ",images/Zubat.png
+Golbat,Poison,Flying,"large, blue, chiropteran Pokémon with purple wing membranes",images/Golbat.png
+Oddish,Grass,Poison,Pokémon that resembles a blue plant bulb or a root vegetable ,images/Oddish.png
+Gloom,Grass,Poison,"blue, bipedal Rafflesia -like Pokémon with rudimentary hands and feet",images/Gloom.png
+Vileplume,Grass,Poison,"indigo, bipedal Rafflesia -like Pokémon with rudimentary hands and feet",images/Vileplume.png
+Paras,Bug,Grass,"orange, insectoid Pokémon that resembles the nymph stage of a cicada ",images/Paras.png
+Parasect,Bug,Grass,"orange, insectoid Pokémon that has been completely overtaken by the parasitic mushroom on its back",images/Parasect.png
+Venonat,Bug,Poison,insect Pokémon with a spherical body covered in purple fur,images/Venonat.png
+Venomoth,Bug,Poison,lepidopteran insect Pokémon whose body is varying shades of purple,images/Venomoth.png
+Diglett,Ground,None,"tiny, brown Pokémon that seems to be perpetually buried within the earth, leaving only its head visible",images/Diglett.png
+Dugtrio,Ground,None,"set of Diglett triplets sharing a single body, although no one knows what its body looks like since it's perpetually buried underground",images/Dugtrio.png
+Meowth,Normal,None,"small, feline Pokémon with cream-colored fur that turns brown at the tips of its hind paws and tail",images/Meowth.png
+Persian,Normal,None,"large, quadrupedal, feline Pokémon ",images/Persian.png
+Psyduck,Water,None,yellow Pokémon resembling a duck or a bipedal platypus ,images/Psyduck.png
+Golduck,Water,None,"blue, bipedal, duck , or platypus -like Pokémon ",images/Golduck.png
+Mankey,Fighting,None,"small, simian Pokémon , similar to a New World monkey ",images/Mankey.png
+Primeape,Fighting,None,"bipedal, simian Pokémon with a round body covered in light beige, shaggy fur",images/Primeape.png
+Growlithe,Fire,None,quadrupedal canine Pokémon ,images/Growlithe.png
+Arcanine,Fire,None,"quadrupedal, canine Pokémon with an orange pelt marked by jagged black stripes",images/Arcanine.png
+Poliwag,Water,None,"amphibian Pokémon resembling a blue, spherical tadpole ",images/Poliwag.png
+Poliwhirl,Water,None,"blue, bipedal amphibian Pokémon with a spherical body",images/Poliwhirl.png
+Poliwrath,Water,Fighting,"blue, bipedal amphibian Pokémon with a round body and muscular arms",images/Poliwrath.png
+Abra,Psychic,None,bipedal mammalian Pokémon that is primarily yellow,images/Abra.png
+Kadabra,Psychic,None,"primarily yellow, slightly humanoid Pokémon with mammalian features",images/Kadabra.png
+Alakazam,Psychic,None,slightly humanoid Pokémon with a large mustache,images/Alakazam.png
+Machop,Fighting,None,"humanoid , bipedal Pokémon that has blue-gray skin",images/Machop.png
+Machoke,Fighting,None,"bipedal, humanoid Pokémon covered in blue-gray skin (purple prior to Generation VI )",images/Machoke.png
+Machamp,Fighting,None,humanoid Pokémon with four well-muscled arms,images/Machamp.png
+Bellsprout,Grass,Poison,plant -based Pokémon with a stem-like brown body,images/Bellsprout.png
+Weepinbell,Grass,Poison,"pitcher plant Pokémon with a yellow, bell-shaped body",images/Weepinbell.png
+Victreebel,Grass,Poison,pitcher plant Pokémon with a bell-shaped body,images/Victreebel.png
+Tentacool,Water,Poison,"small, cnidarian Pokémon ",images/Tentacool.png
+Tentacruel,Water,Poison,"large, cnidarian Pokémon ",images/Tentacruel.png
+Geodude,Rock,Ground,brownish-gray boulder -like Pokémon ,images/Geodude.png
+Graveler,Rock,Ground,"bipedal, boulder Pokémon ",images/Graveler.png
+Golem,Rock,Ground,"bipedal tortoise-like boulder Pokémon with a spherical body covered by a shell of plated, green rocks",images/Golem.png
+Ponyta,Fire,None,equine Pokémon with cream-colored fur that resembles a foal/filly,images/Ponyta.png
+Rapidash,Fire,None,equine Pokémon with cream-colored fur and a pointed horn on its forehead,images/Rapidash.png
+Slowpoke,Water,Psychic,pink Pokémon that resembles a cross between a salamander and a hippopotamus ,images/Slowpoke.png
+Slowbro,Water,Psychic,"bipedal, pink Pokémon with a tan, striped belly and a rounded, tan muzzle",images/Slowbro.png
+Magnemite,Electric,Steel,"seemingly robotic Pokémon that has a gray, spherical metal body, with blue-and-red tipped horseshoe magnets on each side and a single, large eye",images/Magnemite.png
+Magneton,Electric,Steel,"robot-like Pokémon , the result of three Magnemite becoming linked together by a strong magnetic force, although a single Magnemite can evolve by itself when there are no other Magnemite in the vicinity",images/Magneton.png
+Farfetch'd,Normal,Flying,avian Pokémon that resembles a light brown duck with a white underbelly,images/Farfetch'd.png
+Doduo,Normal,Flying,"two-headed, bipedal avian Pokémon ",images/Doduo.png
+Dodrio,Normal,Flying,"large, wingless, three-headed avian Pokémon ",images/Dodrio.png
+Seel,Water,None,pinniped Pokémon with a thick hide covered in bluish-white fur,images/Seel.png
+Dewgong,Water,Ice,"pinniped Pokémon with a snowy white, furry body",images/Dewgong.png
+Grimer,Poison,None,"slimy, amorphous Pokémon , born from sludge in dirty streams or seabeds that are exposed to lunar radiation",images/Grimer.png
+Muk,Poison,None,"large, sticky, amorphous Pokémon made of living purple sludge",images/Muk.png
+Shellder,Water,None,"bivalve mollusk Pokémon encased within a spiky, blue-violet bivalve shell",images/Shellder.png
+Cloyster,Water,Ice,black bivalve mollusk Pokémon ,images/Cloyster.png
+Gastly,Ghost,Poison,"true form, due to 95% of its body being poisonous gas, with the other 5% believed to be made up of the souls of those who died from the gas",images/Gastly.png
+Haunter,Ghost,Poison,purple Pokémon with a gaseous body,images/Haunter.png
+Gengar,Ghost,Poison,"dark purple, bipedal Pokémon with a roundish body",images/Gengar.png
+Onix,Rock,Ground,Pokémon composed of a giant chain of gray boulders that become smaller towards the tail,images/Onix.png
+Drowzee,Psychic,None,bipedal Pokémon that resembles a tapir ,images/Drowzee.png
+Hypno,Psychic,None,"bipedal, slightly humanoid Pokémon that has yellow skin",images/Hypno.png
+Krabby,Water,None,crustacean Pokémon with a strong outer shell protecting its small body,images/Krabby.png
+Kingler,Water,None,crustacean Pokémon resembling a crab ,images/Kingler.png
+Voltorb,Electric,None,spherical Pokémon that resembles a buttonless Poké Ball with eyes,images/Voltorb.png
+Electrode,Electric,None,"round Pokémon resembling an upside-down Poké Ball with a smile mouth, black slit eyes, prominent black eyebrows that are usually depicted with an angry expression and eyes",images/Electrode.png
+Exeggcute,Grass,Psychic,"Pokémon resembling a group of six light pink ""eggs"", usually seen arranged with five heads huddled around a sixth",images/Exeggcute.png
+Exeggutor,Grass,Psychic,"tall, bipedal Pokémon that resembles a coconut tree or palm tree",images/Exeggutor.png
+Cubone,Ground,None,"small, bipedal, dinosaur -like reptilian Pokémon with a light brown hide that covers most of its body, except for its cream-colored belly",images/Cubone.png
+Marowak,Ground,None,bipedal Pokémon with light brown skin and a cream-colored underside,images/Marowak.png
+Hitmonlee,Fighting,None,humanoid Pokémon with an ovoid body,images/Hitmonlee.png
+Hitmonchan,Fighting,None,"tan, humanoid Pokémon that is exclusively male and has no female counterpart",images/Hitmonchan.png
+Lickitung,Normal,None,"bipedal amphibian Pokémon with a round body and a thick, powerful tail",images/Lickitung.png
+Koffing,Poison,None,spherical Pokémon filled with toxic gases,images/Koffing.png
+Weezing,Poison,None,purple Pokémon consisting of two spherical heads connected by a thin tube with another sphere in the center,images/Weezing.png
+Rhyhorn,Ground,Rock,"rhinoceros -like Pokémon with a body covered in gray, rocky plates",images/Rhyhorn.png
+Rhydon,Ground,Rock,"large, gray, bipedal Pokémon with features similar to both dinosaurs and rhinoceroses",images/Rhydon.png
+Chansey,Normal,None,"pink, ovoid Pokémon with stubby arms and dark pink feet",images/Chansey.png
+Tangela,Grass,None,"plant Pokémon covered by blue, seaweed-like vines that obscure its face",images/Tangela.png
+Kangaskhan,Normal,None,"large, bipedal marsupial Pokémon that vaguely resembles a kangaroo ",images/Kangaskhan.png
+Horsea,Water,None,"light blue, piscine Pokémon that is similar to a seahorse ",images/Horsea.png
+Seadra,Water,None,"light blue, piscine Pokémon that is similar to a seahorse with a cream-colored belly covered in rough scales",images/Seadra.png
+Goldeen,Water,None,white piscine Pokémon with orange markings,images/Goldeen.png
+Seaking,Water,None,"primarily orange-and-white, piscine Pokémon ",images/Seaking.png
+Staryu,Water,None,"golden-brown, echinoderm Pokémon with faceted skin and five appendages",images/Staryu.png
+Starmie,Water,Psychic,echinoderm Pokémon that resembles two violet starfish with faceted skin and five appendages each,images/Starmie.png
+Mr. Mime,Psychic,Fairy,,images/Mr._Mime.png
+Scyther,Bug,Flying,"bipedal, insectoid Pokémon ",images/Scyther.png
+Jynx,Ice,Psychic,"bipedal, humanoid Pokémon that resembles a woman",images/Jynx.png
+Electabuzz,Electric,None,slightly humanoid Pokémon with a few feline traits,images/Electabuzz.png
+Magmar,Fire,None,bipedal Pokémon that has a red body with yellow flame designs along the bottom half,images/Magmar.png
+Pinsir,Bug,None,"bipedal, coleopteran insectoid Pokémon with a wide, dull-brown body divided into segments by thin lines",images/Pinsir.png
+Tauros,Normal,None,"quadrupedal, bovine Pokémon ",images/Tauros.png
+Magikarp,Water,None,"piscine Pokémon with large, heavy reddish-orange scales",images/Magikarp.png
+Gyarados,Water,Flying,"piscine , draconic Pokémon with a long serpentine body covered in slightly overlapping scales",images/Gyarados.png
+Lapras,Water,Ice,marine reptilian Pokémon that resembles a plesiosaur ,images/Lapras.png
+Ditto,Normal,None,"state, Ditto is a light-purple or pink blob-like Pokémon with vestigial facial features",images/Ditto.png
+Eevee,Normal,None,"small, mammalian , quadrupedal Pokémon with primarily brown fur",images/Eevee.png
+Vaporeon,Water,None,Pokémon that shares physical traits with both aquatic and land animals,images/Vaporeon.png
+Jolteon,Electric,None,"quadrupedal, mammalian Pokémon ",images/Jolteon.png
+Flareon,Fire,None,"mammalian , quadrupedal Pokémon covered in short, reddish-orange fur",images/Flareon.png
+Porygon,Normal,None,artificial Pokémon made completely out of programming code,images/Porygon.png
+Omanyte,Rock,Water,small extinct cephalopod mollusk Pokémon similar to an ammonite or nautilus ,images/Omanyte.png
+Omastar,Rock,Water,cephalopod mollusk Pokémon similar to an ammonite or nautilus ,images/Omastar.png
+Kabuto,Rock,Water,small arthropod Pokémon resembling a horseshoe crab ,images/Kabuto.png
+Kabutops,Rock,Water,"bipedal prehistoric arthropod Pokémon with a skeletal, well-armored build",images/Kabutops.png
+Aerodactyl,Rock,Flying,"reptilian , bipedal prehistoric Pokémon that resembles a pterosaur with several draconic features",images/Aerodactyl.png
+Snorlax,Normal,None,"huge, bipedal, dark blue-green mammalian Pokémon with a cream-colored face, belly, and feet",images/Snorlax.png
+Articuno,Ice,Flying,large avian Pokémon with predominantly sky blue plumage and wings said to be made of ice,images/Articuno.png
+Zapdos,Electric,Flying,"large, avian Pokémon with predominantly yellow plumage",images/Zapdos.png
+Moltres,Fire,Flying,"large, avian Pokémon with a light yellow plumage",images/Moltres.png
+Dratini,Dragon,None,reptilian Pokémon with a blue serpentine body and a white underside,images/Dratini.png
+Dragonair,Dragon,None,"long, serpentine reptilian Pokémon with sky blue scales and a white underside",images/Dragonair.png
+Dragonite,Dragon,Flying,"draconic , bipedal reptilian Pokémon with light orange skin",images/Dragonite.png
+Mewtwo,Psychic,None,artificial Pokémon ,images/Mewtwo.png
+Mew,Psychic,None,"pink, bipedal Pokémon with mammalian features",images/Mew.png
+Chikorita,Grass,None,"small, quadrupedal Pokémon ",images/Chikorita.png
+Bayleef,Grass,None,"quadrupedal, reptilian Pokémon that resembles a sauropod dinosaur ",images/Bayleef.png
+Meganium,Grass,None,"large, quadrupedal, reptilian Pokémon that resembles a sauropod dinosaur ",images/Meganium.png
+Cyndaquil,Fire,None,"small, bipedal mammalian Pokémon with bluish fur on top of its body and cream-colored fur on its underside",images/Cyndaquil.png
+Quilava,Fire,None,quadrupedal Pokémon with a long and slender body,images/Quilava.png
+Typhlosion,Fire,None,"bulky mammalian Pokémon with a long, yet agile body",images/Typhlosion.png
+Totodile,Water,None,"bipedal, crocodilian Pokémon with well-developed jaws",images/Totodile.png
+Croconaw,Water,None,"bipedal, crocodilian Pokémon ",images/Croconaw.png
+Feraligatr,Water,None,"bulky, bipedal, crocodilian Pokémon with blue scales",images/Feraligatr.png
+Sentret,Normal,None,small mammalian Pokémon covered in brown fur,images/Sentret.png
+Furret,Normal,None,"long, slim-bodied mustelid Pokémon with cream-colored fur and dark brown rings along the length of its body",images/Furret.png
+Hoothoot,Normal,Flying,avian Pokémon that resembles an owl with a round body,images/Hoothoot.png
+Noctowl,Normal,Flying,avian Pokémon that resembles an owl,images/Noctowl.png
+Ledyba,Bug,Flying,coleopteran insectoid Pokémon that resembles a ladybug ,images/Ledyba.png
+Ledian,Bug,Flying,coleopteran insectoid Pokémon that resembles a slightly humanoid ladybug ,images/Ledian.png
+Spinarak,Bug,Poison,green arachnid Pokémon that resembles a spider ,images/Spinarak.png
+Ariados,Bug,Poison,red arachnid Pokémon that resembles a spider,images/Ariados.png
+Crobat,Poison,Flying,"purple, chiropteran Pokémon with a small, round body",images/Crobat.png
+Chinchou,Water,Electric,"small, piscine Pokémon with a round, blue body",images/Chinchou.png
+Lanturn,Water,Electric,blue piscine Pokémon resembling an anglerfish ,images/Lanturn.png
+Pichu,Electric,None,"small, ground-dwelling rodent Pokémon with pale yellow fur",images/Pichu.png
+Cleffa,Fairy,None,"small, pink Pokémon that is vaguely star-shaped in appearance",images/Cleffa.png
+Igglybuff,Normal,Fairy,"small, bipedal balloon -like Pokémon that is completely pink",images/Igglybuff.png
+Togepi,Fairy,None,"small, light-yellow Pokémon with a rounded, egg-shaped body",images/Togepi.png
+Togetic,Fairy,Flying,"dainty, bipedal Pokémon that is small in stature",images/Togetic.png
+Natu,Psychic,Flying,"tiny, mostly green avian Pokémon with a nearly spherical body colored in accents of red, yellow, and black",images/Natu.png
+Xatu,Psychic,Flying,"green, trogon -like Pokémon with long, red-and-black tipped white wings that cover most of its front",images/Xatu.png
+Mareep,Electric,None,"ovine Pokémon with fluffy cream-colored wool covering its entire body, as well as a curly tuft of wool in the middle of its head",images/Mareep.png
+Flaaffy,Electric,None,"pink, bipedal, ovine Pokémon ",images/Flaaffy.png
+Ampharos,Electric,None,"yellow, bipedal ovine Pokémon with a white belly",images/Ampharos.png
+Bellossom,Grass,None,primarily green flowering plant Pokémon with circular blue eyes and red markings on its cheeks,images/Bellossom.png
+Marill,Water,Fairy,"small, blue, bipedal semi-aquatic rodent Pokémon ",images/Marill.png
+Azumarill,Water,Fairy,"blue, bipedal semiaquatic leporine Pokémon that has an ovoid body",images/Azumarill.png
+Sudowoodo,Rock,None,"Pokémon that has a brown, log-shaped body with yellow spots",images/Sudowoodo.png
+Politoed,Water,None,"green, bipedal, amphibian Pokémon with yellow hands, belly, throat, and toes that resembles a frog",images/Politoed.png
+Hoppip,Grass,Flying,"round, pink plant Pokémon with long green leaves growing on top of its head",images/Hoppip.png
+Skiploom,Grass,Flying,"plant Pokémon that has a round, green body with stubby arms, feet, and tail",images/Skiploom.png
+Jumpluff,Grass,Flying,"round, blue plant Pokémon with red, pupilless, beady eyes, two small, round feet, and a tail",images/Jumpluff.png
+Aipom,Normal,None,simian Pokémon with a three-fingered hand at the end of its tail,images/Aipom.png
+Sunkern,Grass,None,"mostly yellow, seed -like Pokémon with a small sprout growing out of its top",images/Sunkern.png
+Yanma,Bug,Flying,"large, red insectoid Pokémon that resembles a dragonfly ",images/Yanma.png
+Wooper,Water,Ground,"mostly blue, amphibious Pokémon that resembles an upright, armless axolotl ",images/Wooper.png
+Quagsire,Water,Ground,"light blue, bipedal, amphibious Pokémon ",images/Quagsire.png
+Espeon,Psychic,None,"quadrupedal, feline-like mammalian Pokémon with slender legs and dainty paws",images/Espeon.png
+Umbreon,Dark,None,"mammalian Pokémon which has a sleek, black body with four slender legs and crimson eyes",images/Umbreon.png
+Murkrow,Dark,Flying,avian Pokémon with black feathers,images/Murkrow.png
+Slowking,Water,Psychic,bipedal Pokémon with a Shellder latched onto its head,images/Slowking.png
+Misdreavus,Ghost,None,"dark bluish-green, ghost-like Pokémon ",images/Misdreavus.png
+Unown,Psychic,None,"flat, thin Pokémon shaped like a circular eye with appendages that make it resemble a letter or a punctuation mark",images/Unown.png
+Wobbuffet,Psychic,None,"tall, cyan Pokémon with a soft body",images/Wobbuffet.png
+Girafarig,Normal,Psychic,"cloven-hooved, quadrupedal giraffine Pokémon with a long neck",images/Girafarig.png
+Pineco,Bug,None,"Pokémon encased in a teal, pine cone-like shell that protects it from bird Pokémon",images/Pineco.png
+Forretress,Bug,Steel,"large, spherical insectoid Pokémon with no visible limbs",images/Forretress.png
+Dunsparce,Normal,None,"serpentine , and somewhat insectoid , Pokémon with a primarily yellow body, blue underside, and blue-and-cream-striped back",images/Dunsparce.png
+Gligar,Ground,Flying,"purple, chiropteran Pokémon with scorpion features",images/Gligar.png
+Steelix,Steel,Ground,"long, serpentine Pokémon with a silvery-gray body made of rock-like sections, which can possess chips and scrapes from fights and tunneling",images/Steelix.png
+Snubbull,Fairy,None,"pink, bipedal, bulldog -like Pokémon with blue polka dots covering its body",images/Snubbull.png
+Granbull,Fairy,None,"stout, purplish-pink, bipedal, bulldog -like Pokémon ",images/Granbull.png
+Qwilfish,Water,Poison,"sea dwelling piscine Pokémon with a spherical body and a flat, paddle-shaped tail",images/Qwilfish.png
+Scizor,Bug,Steel,"bipedal, insectoid Pokémon with a red, metallic exoskeleton",images/Scizor.png
+Shuckle,Bug,Rock,slender Pokémon with a yellow body that appears to be soft,images/Shuckle.png
+Heracross,Bug,Fighting,"bipedal, coleopteran insectoid Pokémon covered in a blue exoskeleton as hard as steel",images/Heracross.png
+Sneasel,Dark,Ice,bipedal Pokémon that resembles both a cat and a weasel,images/Sneasel.png
+Teddiursa,Normal,None,"bipedal, ursine Pokémon covered in short, orange-brown fur Even though it's classified as bipedal, Teddiursa sometimes move around on all four limbs",images/Teddiursa.png
+Ursaring,Normal,None,"bipedal, ursine Pokémon ",images/Ursaring.png
+Slugma,Fire,None,limbless gastropod mollusk Pokémon composed of magma ,images/Slugma.png
+Magcargo,Fire,Rock,"limbless, gastropod mollusk Pokémon consisting almost entirely of bright red magma ",images/Magcargo.png
+Swinub,Ice,Ground,small porcine Pokémon ,images/Swinub.png
+Piloswine,Ice,Ground,"big, brown, furry porcine Pokémon with an impressive hump on its back",images/Piloswine.png
+Corsola,Water,Rock,"small, pink, roundish Pokémon with branch-like growths on its back, which are similar to coral",images/Corsola.png
+Remoraid,Water,None,light blue piscine Pokémon with saucer-like eyes and a mouth with four pointed teeth,images/Remoraid.png
+Octillery,Water,None,"red, cephalopod -like Pokémon with large, round eyes and a turret-like mouth",images/Octillery.png
+Delibird,Ice,Flying,"red, avian Pokémon with a white, hollow, and bag-like tail",images/Delibird.png
+Mantine,Water,Flying,"large, ray-like Pokémon ",images/Mantine.png
+Skarmory,Steel,Flying,"silver-gray, avian Pokémon with a long, metallic blue neck, legs, and tail",images/Skarmory.png
+Houndour,Dark,Fire,"quadrupedal, canine Pokémon with short, black fur and a red underbelly and muzzle",images/Houndour.png
+Houndoom,Dark,Fire,"quadrupedal, canine Pokémon with black fur, a long orange snout, and an orange underbelly",images/Houndoom.png
+Kingdra,Water,Dragon,"large, piscine Pokémon that is similar to a seahorse with a tightly curled tail",images/Kingdra.png
+Phanpy,Ground,None,"small, horizon-blue proboscid Pokémon that resembles a baby elephant",images/Phanpy.png
+Donphan,Ground,None,"gray, proboscid Pokémon with a thick, black band of hide running down the length of its back and extending to the tip of its long trunk",images/Donphan.png
+Porygon2,Normal,None,"rounded, magenta, artificial Pokémon that shows similarities to a drinking bird ",images/Porygon2.png
+Stantler,Normal,None,"quadrupedal, cervid Pokémon ",images/Stantler.png
+Smeargle,Normal,None,"bipedal, beagle -like Pokémon with white and brown fur",images/Smeargle.png
+Tyrogue,Fighting,None,humanoid Pokémon with a predominantly pale purple body and brown hips and feet that resemble short pants and shoes,images/Tyrogue.png
+Hitmontop,Fighting,None,vaguely humanoid Pokémon capable of spinning on its head,images/Hitmontop.png
+Smoochum,Ice,Psychic,"small, humanoid Pokémon that resembles a baby",images/Smoochum.png
+Elekid,Electric,None,"yellow, round-bodied Pokémon with black stripes",images/Elekid.png
+Magby,Fire,None,"bipedal Pokémon that has a red body with a yellow, flame-shaped marking on its stomach and a black collar marking on its neck",images/Magby.png
+Blissey,Normal,None,"Pokémon that has a large, ovoid body with a pink upper body and white lower body",images/Blissey.png
+Raikou,Electric,None,"quadrupedal, yellow, tiger -like Pokémon with black stripes and a white underside",images/Raikou.png
+Entei,Fire,None,"massive, leonine , quadrupedal Pokémon with some mastiff qualities",images/Entei.png
+Suicune,Water,None,"slim, quadrupedal, blue, mammalian Pokémon with white, diamond-shaped markings",images/Suicune.png
+Larvitar,Rock,Ground,"small, green reptilian Pokémon with rocky skin",images/Larvitar.png
+Pupitar,Rock,Ground,"Pokémon encased inside a thick grayish-blue shell, sporting a hardness that is comparable to bedrock",images/Pupitar.png
+Tyranitar,Rock,Dark,"large, bipedal, dinosaurian Pokémon with a green, armor-like hide covering its body",images/Tyranitar.png
+Lugia,Psychic,Flying,"large Pokémon that resembles a dragon , a plesiosaur, and a bird",images/Lugia.png
+Ho-Oh,Fire,Flying,avian Pokémon resembling a phoenix and a peacock,images/Ho-Oh.png
+Celebi,Psychic,Grass,"green, fairy -like Pokémon ",images/Celebi.png
+Treecko,Grass,None,"small, green, bipedal reptilian Pokémon ",images/Treecko.png
+Grovyle,Grass,None,bipedal Pokémon similar in appearance to a theropod dinosaur,images/Grovyle.png
+Sceptile,Grass,None,"reptilian, bipedal Pokémon ",images/Sceptile.png
+Torchic,Fire,None,"small, chick Pokémon with stubby, downy, yellow wings",images/Torchic.png
+Combusken,Fire,Fighting,"bipedal, chicken-like Pokémon ",images/Combusken.png
+Blaziken,Fire,Fighting,"bipedal, chicken-like Pokémon ",images/Blaziken.png
+Mudkip,Water,None,"small, amphibious, quadrupedal Pokémon ",images/Mudkip.png
+Marshtomp,Water,Ground,"amphibious, bipedal Pokémon similar in appearance to a salamander or mudskipper",images/Marshtomp.png
+Swampert,Water,Ground,"amphibian -like Pokémon with a bulky frame and four thick limbs, the two longer ones at the front serving as arms while the shorter limbs provide support for the creature if it chooses to stand upright",images/Swampert.png
+Poochyena,Dark,None,"name implies, is a quadrupedal Pokémon similar in appearance to hyenas and canines",images/Poochyena.png
+Mightyena,Dark,None,mammalian Pokémon that strongly resembles a cross between a wolf and a hyena,images/Mightyena.png
+Zigzagoon,Normal,None,"quadrupedal mammalian Pokémon resembling a raccoon, raccoon dog, or badger, with bristly, zigzag-patterned fur",images/Zigzagoon.png
+Linoone,Normal,None,"slender-bodied, quadrupedal Pokémon ",images/Linoone.png
+Wurmple,Bug,None,"small, caterpillar -like Pokémon ",images/Wurmple.png
+Silcoon,Bug,None,cocoon-like Pokémon that uses silk to attach itself to tree branches,images/Silcoon.png
+Beautifly,Bug,Flying,butterfly -like Pokémon easily recognizable by its two pairs of colorful wings,images/Beautifly.png
+Cascoon,Bug,None,"round, cocoon-like Pokémon",images/Cascoon.png
+Dustox,Bug,Poison,moth -like Pokémon with two pairs of wings,images/Dustox.png
+Lotad,Water,Grass,"small, blue plant Pokémon with six stubby legs",images/Lotad.png
+Lombre,Water,Grass,bipedal plant Pokémon that is mostly green with some light blue markings,images/Lombre.png
+Ludicolo,Water,Grass,bipedal plant Pokémon that appears to be a mixture of a pineapple and a duck,images/Ludicolo.png
+Seedot,Grass,None,"small, brown plant Pokémon that resembles an acorn",images/Seedot.png
+Nuzleaf,Grass,Dark,bipedal plant Pokémon with a single green leaf atop its head,images/Nuzleaf.png
+Shiftry,Grass,Dark,"bipedal, portly plant Pokémon that appears to be made of wood",images/Shiftry.png
+Taillow,Normal,Flying,small avian Pokémon with dark blue feathers,images/Taillow.png
+Swellow,Normal,Flying,"large, dark-blue avian Pokémon with a red breast and face",images/Swellow.png
+Wingull,Water,Flying,"small, white Pokémon similar in appearance to a seagull ",images/Wingull.png
+Pelipper,Water,Flying,pelican -like Pokémon whose head and bill make up the majority of its body,images/Pelipper.png
+Ralts,Psychic,Fairy,humanoid Pokémon with a white body,images/Ralts.png
+Kirlia,Psychic,Fairy,"bipedal, maiden-like humanoid Pokémon that appears to be wearing a tutu",images/Kirlia.png
+Gardevoir,Psychic,Fairy,"bipedal, humanoid Pokémon whose body resembles a flowing gown",images/Gardevoir.png
+Surskit,Bug,Water,blue insectoid Pokémon ,images/Surskit.png
+Masquerain,Bug,Flying,light blue insectoid Pokémon with two pairs of rhombus-shaped wings on each side of its body,images/Masquerain.png
+Shroomish,Grass,None,small fungus Pokémon similar to a mushroom,images/Shroomish.png
+Breloom,Grass,Fighting,"bipedal, mushroom -like Pokémon with some kangaroo and dinosaur-like qualities",images/Breloom.png
+Slakoth,Normal,None,"brown, quadrupedal Pokémon with sloth -like qualities",images/Slakoth.png
+Vigoroth,Normal,None,"white, sloth-like, bipedal Pokémon with a teardrop-shaped tuft of red fur on its forehead",images/Vigoroth.png
+Slaking,Normal,None,"large, bulky, ape-like bipedal Pokémon ",images/Slaking.png
+Nincada,Bug,Ground,"small, whitish, insectoid Pokémon ",images/Nincada.png
+Ninjask,Bug,Flying,"small, cicada-like Pokémon with two pairs of wings",images/Ninjask.png
+Shedinja,Bug,Ghost,Pokémon resembling a cicada's shed exoskeleton,images/Shedinja.png
+Whismur,Normal,None,"mauve, bipedal Pokémon with a spherical body",images/Whismur.png
+Loudred,Normal,None,"purple, bipedal Pokémon with a square build",images/Loudred.png
+Exploud,Normal,None,"blue, bipedal Pokémon with a large mouth",images/Exploud.png
+Makuhita,Fighting,None,bipedal humanoid Pokémon with a bulky build,images/Makuhita.png
+Hariyama,Fighting,None,"large, bulky humanoid Pokémon that is modeled after a sumo wrestler",images/Hariyama.png
+Azurill,Normal,Fairy,"round, blue mouse Pokémon ",images/Azurill.png
+Nosepass,Rock,None,"blue, angular, bipedal Pokémon that closely resembles a Moai ",images/Nosepass.png
+Skitty,Normal,None,"pink, feline Pokémon with a stumpy body and four short legs",images/Skitty.png
+Delcatty,Normal,None,"quadrupedal, feline Pokémon with a mostly tan body",images/Delcatty.png
+Sableye,Dark,Ghost,"bipedal humanoid Pokémon with a dark purple body, armed with sharp teeth and claws, which it uses to dig through soil",images/Sableye.png
+Mawile,Steel,Fairy,"short, bipedal, humanoid Pokémon with a pale yellow body",images/Mawile.png
+Aron,Steel,Rock,quadrupedal Pokémon with four stubby legs and a large round head,images/Aron.png
+Lairon,Steel,Rock,"stocky, armored Pokémon with four short legs",images/Lairon.png
+Aggron,Steel,Rock,"huge, bipedal Pokémon ",images/Aggron.png
+Meditite,Fighting,Psychic,"humanoid, bipedal Pokémon that resembles a person meditating",images/Meditite.png
+Medicham,Fighting,Psychic,"humanoid, bipedal Pokémon that resembles a yoga practitioner",images/Medicham.png
+Electrike,Electric,None,"green, canine Pokémon with yellow markings",images/Electrike.png
+Manectric,Electric,None,"canine, quadrupedal Pokémon ",images/Manectric.png
+Plusle,Electric,None,cream-colored bipedal Pokémon with red markings,images/Plusle.png
+Minun,Electric,None,cream-colored bipedal Pokémon with blue markings,images/Minun.png
+Volbeat,Bug,None,"firefly-like, bipedal Pokémon ",images/Volbeat.png
+Illumise,Bug,None,"firefly-like, bipedal Pokémon ",images/Illumise.png
+Roselia,Grass,Poison,"small, light green bipedal Pokémon ",images/Roselia.png
+Gulpin,Poison,None,"round, green, amorphous Pokémon ",images/Gulpin.png
+Swalot,Poison,None,"tall, purple, amorphous Pokémon ",images/Swalot.png
+Carvanha,Water,Dark,"fish Pokémon with a body covered in tiny, sharp denticles ",images/Carvanha.png
+Sharpedo,Water,Dark,"torpedo-shaped shark Pokémon covered with tiny, sharp denticles ",images/Sharpedo.png
+Wailmer,Water,None,spherical whale Pokémon with no tail,images/Wailmer.png
+Wailord,Water,None,huge cetacean Pokémon resembling the blue whale ,images/Wailord.png
+Numel,Fire,Ground,"yellow, quadrupedal Pokémon that resembles a Dromedary camel with a volcano-like hump on its back",images/Numel.png
+Camerupt,Fire,Ground,quadrupedal Pokémon that resembles a Bactrian camel ,images/Camerupt.png
+Torkoal,Fire,None,"tortoise -like, quadrupedal Pokémon ",images/Torkoal.png
+Spoink,Psychic,None,"gray, pig -like Pokémon ",images/Spoink.png
+Grumpig,Psychic,None,"bipedal, pig -like Pokémon ",images/Grumpig.png
+Spinda,Normal,None,"bipedal, red panda Pokémon with rabbit-like features",images/Spinda.png
+Trapinch,Ground,None,"orange, insectoid Pokémon ",images/Trapinch.png
+Vibrava,Ground,Dragon,dragonfly -like Pokémon ,images/Vibrava.png
+Flygon,Ground,Dragon,"Pokémon that resembles a slightly insectoid, bipedal dragon ",images/Flygon.png
+Cacnea,Grass,None,"green, bipedal Pokémon with a round body and cactus-like striations",images/Cacnea.png
+Cacturne,Grass,Dark,"humanoid, bipedal Pokémon that resembles a green scarecrow made of cacti",images/Cacturne.png
+Swablu,Normal,Flying,"avian Pokémon with a round, blue body",images/Swablu.png
+Altaria,Dragon,Flying,"blue, avian Pokémon ",images/Altaria.png
+Zangoose,Normal,None,bipedal Pokémon resembling a cross between a mongoose and a cat,images/Zangoose.png
+Seviper,Poison,None,serpentine Pokémon that is usually depicted scrunched up like an accordion,images/Seviper.png
+Lunatone,Rock,Psychic,"cream-colored, rock Pokémon with a crescent moon shape",images/Lunatone.png
+Solrock,Rock,Psychic,"primarily orange, spherical Pokémon ",images/Solrock.png
+Barboach,Water,Ground,"small, serpentine Pokémon that resembles a loach ",images/Barboach.png
+Whiscash,Water,Ground,"dark blue, chubby catfish-like Pokémon with a yellow underbelly",images/Whiscash.png
+Corphish,Water,None,"red-shelled, crustacean Pokémon with a short tail similar to a lobster",images/Corphish.png
+Crawdaunt,Water,Dark,"primarily red, crustacean Pokémon with a tan underside",images/Crawdaunt.png
+Baltoy,Ground,Psychic,small Pokémon that resembles a tan figurine made out of clay or mud,images/Baltoy.png
+Claydol,Ground,Psychic,"large, black Pokémon that resembles a mud statue with two stubby legs",images/Claydol.png
+Lileep,Rock,Grass,"plant-like Pokémon based on a crinoid with eight dark-tipped, pink petal-like tentacles protruding from an opening on top of its head",images/Lileep.png
+Cradily,Rock,Grass,"green, plant-like echinoderm Pokémon with various yellow markings on its head, neck, and torso",images/Cradily.png
+Anorith,Rock,Bug,"greenish-gray, arthropod Pokémon that resembles an anomalocaris ",images/Anorith.png
+Armaldo,Rock,Bug,"bipedal, amphibious Pokémon that somewhat resembles a mantis shrimp ",images/Armaldo.png
+Feebas,Water,None,"shabby, old-looking, fishlike Pokémon with a light brown body covered in dark, irregular spots",images/Feebas.png
+Milotic,Water,None,"aquatic, serpentine Pokémon with a primarily cream-colored body",images/Milotic.png
+Castform,Normal,None,artificial Pokémon that changes appearance and attitude based on the weather ,images/Castform.png
+Kecleon,Normal,None,"bipedal, reptilian Pokémon that is usually green",images/Kecleon.png
+Shuppet,Ghost,None,"spherical, levitating Pokémon that appears to be covered by a gray cloth",images/Shuppet.png
+Banette,Ghost,None,"dark gray, doll-like Pokémon that is possessed by pure hatred",images/Banette.png
+Duskull,Ghost,None,Pokémon which appears to be a stylized personification of the Grim Reaper ,images/Duskull.png
+Dusclops,Ghost,None,Pokémon with a roundish gray body with two stubby legs,images/Dusclops.png
+Tropius,Grass,Flying,"large, sauropod -like Pokémon with a brown body wrapped in green leaves on its chest and head",images/Tropius.png
+Chimecho,Psychic,None,"small, round Pokémon with a mainly bluish-white body shaped like a fūrin wind chime ",images/Chimecho.png
+Absol,Dark,None,"quadrupedal, mammalian Pokémon with a primarily white body with some dark blue coloration",images/Absol.png
+Wynaut,Psychic,None,"small, bipedal Pokémon covered in blue fur",images/Wynaut.png
+Snorunt,Ice,None,"small, black Pokémon with an ovoid body",images/Snorunt.png
+Glalie,Ice,None,spherical Pokémon that consists of a black rock core covered by ice,images/Glalie.png
+Spheal,Ice,Water,"chubby, spherical, seal -like Pokémon with a short, flat tail",images/Spheal.png
+Sealeo,Ice,Water,"bright-blue, pinniped Pokémon ",images/Sealeo.png
+Walrein,Ice,Water,"large, walrus -like Pokémon with a layer of blubber under its skin",images/Walrein.png
+Clamperl,Water,None,aquatic bivalve Pokémon that makes its home on the seafloor ,images/Clamperl.png
+Huntail,Water,None,"light-blue, aquatic Pokémon with a serpentine body",images/Huntail.png
+Gorebyss,Water,None,"pink, serpentine Pokémon with a long, thin mouth",images/Gorebyss.png
+Relicanth,Water,Rock,Pokémon that is heavily based on the coelacanth ,images/Relicanth.png
+Luvdisc,Water,None,fishlike Pokémon with a relatively flat body in the shape of a heart,images/Luvdisc.png
+Bagon,Dragon,None,"bipedal, blue, reptilian Pokémon vaguely resembling a Pachycephalosaurus ",images/Bagon.png
+Shelgon,Dragon,None,quadrupedal Pokémon that resembles a pupal stage,images/Shelgon.png
+Salamence,Dragon,Flying,"quadrupedal, draconic Pokémon with a long, tapering tail",images/Salamence.png
+Beldum,Steel,Psychic,robotic Pokémon that has a long body with a set of claws sticking out of its rear end,images/Beldum.png
+Metang,Steel,Psychic,"robotic Pokémon with teal, metallic skin",images/Metang.png
+Metagross,Steel,Psychic,"massive, robotic Pokémon with a turquoise, disc-shaped body, and four legs",images/Metagross.png
+Regirock,Rock,None,"large golem-like Pokémon made of brown and orange rocks, granting it a durable physique",images/Regirock.png
+Regice,Ice,None,"large, blue Pokémon composed of solid Antarctic ice",images/Regice.png
+Registeel,Steel,None,large robotic Pokémon ,images/Registeel.png
+Latias,Dragon,Psychic,Pokémon with a birdlike body stylized after a plane,images/Latias.png
+Latios,Dragon,Psychic,Pokémon with a birdlike body stylized after a plane,images/Latios.png
+Kyogre,Water,None,"massive, whale -like Pokémon with two big pectoral fins, each with four white square-shaped nails",images/Kyogre.png
+Groudon,Ground,None,"massive, bipedal, dinosaur -like Pokémon covered in red, segmented plates of thick, armor-like skin",images/Groudon.png
+Rayquaza,Dragon,Flying,"large, green, serpentine Pokémon that also resembles a missile",images/Rayquaza.png
+Jirachi,Steel,Psychic,"small, white, humanoid Pokémon ",images/Jirachi.png
+Deoxys,Psychic,None,"bipedal, humanoid, extraterrestrial Pokémon that has four forms, each focused on a different stat",images/Deoxys.png
+Turtwig,Grass,None,"small, light green, quadrupedal Pokémon resembling a turtle or tortoise ",images/Turtwig.png
+Grotle,Grass,None,quadrupedal turtle Pokémon with light green skin and a large shell covering its back,images/Grotle.png
+Torterra,Grass,Ground,"tall, bulky, quadrupedal Pokémon resembling a tortoise , with a large shell covering its back",images/Torterra.png
+Chimchar,Fire,None,bipedal Pokémon resembling a chimpanzee,images/Chimchar.png
+Monferno,Fire,Fighting,"bipedal, primate-like Pokémon ",images/Monferno.png
+Infernape,Fire,Fighting,"bipedal, primate-like Pokémon that is primarily reddish-brown with sections of white fur on its chest, head, and lower legs",images/Infernape.png
+Piplup,Water,None,"pale cyan, penguin-like Pokémon , which is covered in thick down to insulate against the cold",images/Piplup.png
+Prinplup,Water,None,"blue, penguin -like Pokémon ",images/Prinplup.png
+Empoleon,Water,Steel,"large, navy-blue, penguin -like Pokémon ",images/Empoleon.png
+Starly,Normal,Flying,avian Pokémon with primarily grayish-brown plumage,images/Starly.png
+Staravia,Normal,Flying,"grayish-brown, avian Pokémon with black and white markings",images/Staravia.png
+Staraptor,Normal,Flying,"grayish-brown, avian Pokémon similar to a large bird of prey",images/Staraptor.png
+Bidoof,Normal,None,"brown, rodent-like Pokémon with four short legs",images/Bidoof.png
+Bibarel,Normal,Water,"bulky, bipedal Pokémon similar to a beaver ",images/Bibarel.png
+Kricketot,Bug,None,"bipedal, bug-like Pokémon ",images/Kricketot.png
+Kricketune,Bug,None,bipedal Pokémon with an insectoid appearance,images/Kricketune.png
+Shinx,Electric,None,"quadrupedal, feline Pokémon resembling a lion cub or lynx kitten",images/Shinx.png
+Luxio,Electric,None,"feline, quadrupedal Pokémon resembling a young lynx or lion",images/Luxio.png
+Luxray,Electric,None,quadrupedal Pokémon resembling a fully-grown lion,images/Luxray.png
+Budew,Grass,Poison,"bipedal, rosebud-like Pokémon ",images/Budew.png
+Roserade,Grass,Poison,bipedal Pokémon with an appearance that incorporates features of roses and masquerade attire,images/Roserade.png
+Cranidos,Rock,None,"gray, dinosaur-like Pokémon resembling the Pachycephalosaurus ",images/Cranidos.png
+Rampardos,Rock,None,"large, dark-gray, dinosaur-like Pokémon resembling a Pachycephalosaurus ",images/Rampardos.png
+Shieldon,Rock,Steel,"small, yellow, ceratopsian-like reptilian Pokémon ",images/Shieldon.png
+Bastiodon,Rock,Steel,Pokémon which appears to be a cross between a ceratopsian such as Chasmosaurus and a bulldozer ,images/Bastiodon.png
+Burmy,Bug,None,"small, larval Pokémon with a black segmented body and a coiled antenna on top of its head",images/Burmy.png
+Wormadam,Bug,Grass,"black, bagworm-like Pokémon with a coat of plants, sand, or garbage, the last of which resembles building insulation",images/Wormadam.png
+Mothim,Bug,Flying,"moth -like Pokémon with two pairs of wings, one pair larger than the other is",images/Mothim.png
+Combee,Bug,Flying,"small, flying, insectoid Pokémon ",images/Combee.png
+Vespiquen,Bug,Flying,"bee-like Pokémon with a typical insect-like, three-part body, i",images/Vespiquen.png
+Pachirisu,Electric,None,"small, white squirrel-like Pokémon with a faint blueish tint and a light blue stripe starting from its forehead and goes all the way down to the tip of the tail",images/Pachirisu.png
+Buizel,Water,None,orange Pokémon resembling a weasel and a sea otter,images/Buizel.png
+Floatzel,Water,None,orange Pokémon resembling an anthropomorphic otter or weasel with longer arms than legs,images/Floatzel.png
+Cherubi,Grass,None,"small, cherry-like Pokémon with a round, deep-pink body with two stubby feet",images/Cherubi.png
+Cherrim,Grass,None,"small Pokémon with two different forms, both of which are dependent on the weather ",images/Cherrim.png
+Shellos,Water,None,sea slug -like Pokémon whose appearance changes depending on which part of the sea it is found in,images/Shellos.png
+Gastrodon,Water,Ground,sea slug -like Pokémon ,images/Gastrodon.png
+Drifloon,Ghost,Flying,"Pokémon with a spherical, purple body",images/Drifloon.png
+Drifblim,Ghost,Flying,"Pokémon that has a large, spherical, purple body with the lower quarter of its body being a lighter purple",images/Drifblim.png
+Buneary,Normal,None,"small, bipedal, rabbit -like Pokémon with brown ears that can curl up",images/Buneary.png
+Lopunny,Normal,None,"bipedal, rabbit -like Pokémon with a dark brown fur and a short, round tail",images/Lopunny.png
+Mismagius,Ghost,None,"purple, ghost-like Pokémon ",images/Mismagius.png
+Honchkrow,Dark,Flying,"dark-blue avian Pokémon with plumage resembling a person dressed in formal attire, one that most resembles a mob boss",images/Honchkrow.png
+Glameow,Normal,None,gray feline Pokémon with a slender physique,images/Glameow.png
+Purugly,Normal,None,rotund gray and white feline Pokémon with a crescent-shaped head,images/Purugly.png
+Chingling,Psychic,None,"yellow, spherical Pokémon similar to a jingle bell",images/Chingling.png
+Stunky,Poison,Dark,"small, skunk -like Pokémon with dark-purple fur",images/Stunky.png
+Skuntank,Poison,Dark,medium-sized mammalian Pokémon that resembles a skunk with a cat-like face,images/Skuntank.png
+Bronzor,Steel,Psychic,"flat, circular, blue-green Pokémon ",images/Bronzor.png
+Bronzong,Steel,Psychic,large Pokémon resembling a blue-green bell with two arms coming out of its sides,images/Bronzong.png
+Bonsly,Rock,None,"round, brown Pokémon with the top of its head resembling a club (♣)",images/Bonsly.png
+Mime Jr.,Psychic,Fairy,,images/Mime_Jr..png
+Happiny,Normal,None,small Pokémon that is shaped like an egg,images/Happiny.png
+Chatot,Normal,Flying,avian Pokémon similar to a parakeet,images/Chatot.png
+Spiritomb,Ghost,Dark,ghostly purple Pokémon attached to a stone,images/Spiritomb.png
+Gible,Dragon,Ground,"small, bipedal dragon-like Pokémon that is primarily grayish-blue",images/Gible.png
+Gabite,Dragon,Ground,"medium-sized, bipedal, dragon-like Pokémon that is primarily blue",images/Gabite.png
+Garchomp,Dragon,Ground,"bipedal, draconian Pokémon that is primarily dark blue in color",images/Garchomp.png
+Munchlax,Normal,None,teal Pokémon with a cream spot on its chest,images/Munchlax.png
+Riolu,Fighting,None,"small, blue, canine Pokémon ",images/Riolu.png
+Lucario,Fighting,Steel,"bipedal, canine-like Pokémon with predominantly blue and black fur",images/Lucario.png
+Hippopotas,Ground,None,"quadrupedal, hippopotamus -like Pokémon that is most commonly found in deserts and other arid places",images/Hippopotas.png
+Hippowdon,Ground,None,"large, hippo-like Pokémon with skin color based on its gender",images/Hippowdon.png
+Skorupi,Poison,Bug,"Pokémon which resembles an oversized, pale purple scorpion",images/Skorupi.png
+Drapion,Poison,Dark,"large, purple, scorpion-like Pokémon ",images/Drapion.png
+Croagunk,Poison,Fighting,"dark ultramarine-blue, bipedal Pokémon that resembles a poison dart frog",images/Croagunk.png
+Toxicroak,Poison,Fighting,"dark blue and teal, bipedal Pokémon resembling a poison dart frog ",images/Toxicroak.png
+Carnivine,Grass,None,green plant-like Pokémon resembling a Venus flytrap ,images/Carnivine.png
+Finneon,Water,None,small fishlike Pokémon with an ellipsoid body,images/Finneon.png
+Snover,Grass,Ice,Pokémon with a white upper body and brown lower body that resembles a snow-covered tree,images/Snover.png
+Abomasnow,Grass,Ice,"large, bipedal Pokémon covered in shaggy, white fur",images/Abomasnow.png
+Weavile,Dark,Ice,"bipedal Pokémon with a pale, gray body that resembles both a cat and a weasel",images/Weavile.png
+Magnezone,Electric,Steel,robot-like Pokémon which resembles a UFO,images/Magnezone.png
+Lickilicky,Normal,None,"dark pink, rotund Pokémon with a small tail and a long tongue",images/Lickilicky.png
+Rhyperior,Ground,Rock,"large, brownish-gray Pokémon with two horns: a larger one on its nose, and smaller one above it",images/Rhyperior.png
+Tangrowth,Grass,None,large Pokémon with a black body wrapped in a large mass of blue vines,images/Tangrowth.png
+Electivire,Electric,None,"large, humanoid Pokémon covered in yellow fur with black stripes",images/Electivire.png
+Magmortar,Fire,None,"large, vaguely humanoid, red-and-yellow-striped Pokémon with an egg-shaped body",images/Magmortar.png
+Togekiss,Fairy,Flying,"white, avian Pokémon with an ovoid body",images/Togekiss.png
+Yanmega,Bug,Flying,"large, dark green dragonfly Pokémon ",images/Yanmega.png
+Leafeon,Grass,None,"mammalian, quadrupedal Pokémon ",images/Leafeon.png
+Glaceon,Ice,None,"quadrupedal, mammalian Pokémon covered in light-blue fur",images/Glaceon.png
+Gliscor,Ground,Flying,"large, mainly blue-purple vampire bat-like Pokémon , partially clad in an insect-like carapace",images/Gliscor.png
+Mamoswine,Ice,Ground,"large, quadrupedal Pokémon resembling a wooly mammoth crossed with a boar",images/Mamoswine.png
+Porygon-Z,Normal,None,"virtual, artificial Pokémon , Porygon-Z does have a physical body",images/Porygon-Z.png
+Gallade,Psychic,Fighting,"white, bipedal, bishōnen -like Pokémon ",images/Gallade.png
+Probopass,Rock,Steel,"mostly blue, rock-like Pokémon ",images/Probopass.png
+Dusknoir,Ghost,None,primarily black Pokémon that somewhat resembles a cyclops,images/Dusknoir.png
+Froslass,Ice,Ghost,"regal, humanoid Pokémon with a hollow torso that resembles a kimono ",images/Froslass.png
+Rotom,Electric,Ghost,"small, orange Pokémon that has a body made of plasma",images/Rotom.png
+Uxie,Psychic,None,"small, gray, fairy-like Pokémon with two gray tails that are each encrusted with a red gem",images/Uxie.png
+Mesprit,Psychic,None,"small, gray, fairy -like Pokémon ",images/Mesprit.png
+Azelf,Psychic,None,"small, gray-blue, fairy-like Pokémon ",images/Azelf.png
+Dialga,Steel,Dragon,"dark-blue, sauropod -like Pokémon with some gray metallic portions and light blue stripes",images/Dialga.png
+Palkia,Water,Dragon,"light-purple, theropod -like Pokémon with stripes and markings of a darker shade and gray underarms and waist",images/Palkia.png
+Heatran,Fire,Steel,"reddish-brown, quadrupedal Pokémon ",images/Heatran.png
+Regigigas,Normal,None,"large, white, golem-like Pokémon ",images/Regigigas.png
+Giratina,Ghost,Dragon,large gray draconic Pokémon with three gold half-rings on each side of its long neck,images/Giratina.png
+Cresselia,Psychic,None,"Pokémon that has a blue, swan-like body with a yellow underside",images/Cresselia.png
+Phione,Water,None,blue Pokémon with a round head and a tiny body,images/Phione.png
+Manaphy,Water,None,"small, blue, aquatic Pokémon with stubby feet and club-like arms that are longer than its body",images/Manaphy.png
+Darkrai,Dark,None,"black, shadow-like Pokémon ",images/Darkrai.png
+Shaymin,Grass,None,"small, white, hedgehog -like Pokémon ",images/Shaymin.png
+Arceus,Normal,None,"white, equine Pokémon with an androgynous appearance",images/Arceus.png
+Victini,Psychic,Fire,"small, rabbit-like Pokémon with large, pointed ears which form the letter V",images/Victini.png
+Snivy,Grass,None,"bipedal, reptilian Pokémon with a slender build",images/Snivy.png
+Servine,Grass,None,"slim bipedal Pokémon that is primarily green with a cream underside, and narrow red eyes",images/Servine.png
+Serperior,Grass,None,"primarily pale green, serpentine Pokémon ",images/Serperior.png
+Tepig,Fire,None,"quadrupedal, pig-like Pokémon that is primarily orange",images/Tepig.png
+Pignite,Fire,Fighting,"bipedal, pig-like Pokémon ",images/Pignite.png
+Emboar,Fire,Fighting,"bulky, bipedal Pokémon with pig-like features",images/Emboar.png
+Oshawott,Water,None,bipedal sea otter-like Pokémon ,images/Oshawott.png
+Dewott,Water,None,"bipedal, otter-like Pokémon that is primarily light blue",images/Dewott.png
+Samurott,Water,None,quadrupedal Pokémon resembling a river otter or sea lion,images/Samurott.png
+Patrat,Normal,None,rodent-like Pokémon that resembles a chipmunk ,images/Patrat.png
+Watchog,Normal,None,"upright, meerkat-like Pokémon with large cheeks and a single, pointed incisor sticking out of its mouth",images/Watchog.png
+Lillipup,Normal,None,"light brown, canine Pokémon ",images/Lillipup.png
+Herdier,Normal,None,"light brown, canine Pokémon with a short snout",images/Herdier.png
+Stoutland,Normal,None,heavyset canine Pokémon with a talent for rescuing people lost at sea or in the mountains,images/Stoutland.png
+Purrloin,Dark,None,"primarily purple, feline Pokémon ",images/Purrloin.png
+Liepard,Dark,None,"slender, purple feline Pokémon speckled with yellow rosettes",images/Liepard.png
+Pansage,Grass,None,"simian, green-and-cream Pokémon ",images/Pansage.png
+Simisage,Grass,None,simian Pokémon that is primarily green,images/Simisage.png
+Pansear,Fire,None,"simian, red-and-cream Pokémon ",images/Pansear.png
+Simisear,Fire,None,"simian Pokémon that is primarily a bright red color, although its muzzle, chest, upper belly, fingers, and toes are all cream-colored",images/Simisear.png
+Panpour,Water,None,"simian, blue-and-cream Pokémon ",images/Panpour.png
+Simipour,Water,None,simian Pokémon that is primarily blue,images/Simipour.png
+Munna,Psychic,None,"pink, nearly spherical, quadrupedal Pokémon of indefinable basis",images/Munna.png
+Musharna,Psychic,None,"rounded, bipedal Pokémon that has a tapir-like trunk",images/Musharna.png
+Pidove,Normal,Flying,"mainly gray, pigeon-like Pokémon ",images/Pidove.png
+Tranquill,Normal,Flying,gray avian Pokémon with lighter gray and black markings,images/Tranquill.png
+Unfezant,Normal,Flying,Pokémon resembling a game bird,images/Unfezant.png
+Blitzle,Electric,None,"black, zebra-like Pokémon with thick, double-pointed white stripes on its neck, chest, back, and hind legs",images/Blitzle.png
+Zebstrika,Electric,None,zebra-like Pokémon ,images/Zebstrika.png
+Roggenrola,Rock,None,roughly spherical rock-like Pokémon ,images/Roggenrola.png
+Boldore,Rock,None,"blue, rock-like Pokémon with an array of reddish-orange crystals on its back and front, and a spine protruding from between its yellow ears",images/Boldore.png
+Gigalith,Rock,None,"blue, quadrupedal Pokémon , with various spiny, reddish-orange, crystalline features jutting out from all over its body",images/Gigalith.png
+Woobat,Psychic,Flying,"blue, spherical Pokémon , resembling a Honduran White Bat ",images/Woobat.png
+Swoobat,Psychic,Flying,"blue, bat-like Pokémon ",images/Swoobat.png
+Drilbur,Ground,None,"mole-like Pokémon that has a short, wide body with two small, ovoid feet with three toes each",images/Drilbur.png
+Excadrill,Ground,Steel,"bipedal, mole-like Pokémon with a dark-brown body with diagonal, red splotches",images/Excadrill.png
+Audino,Normal,None,"bipedal, pink-and-cream Pokémon with oval, blue eyes",images/Audino.png
+Timburr,Fighting,None,gray bipedal Pokémon with a dark purple nose and dark-gray oval-shaped eyes,images/Timburr.png
+Gurdurr,Fighting,None,"gray bipedal Pokémon with a large, round dark-red nose",images/Gurdurr.png
+Conkeldurr,Fighting,None,bipedal sepia-colored Pokémon resembling an ogre,images/Conkeldurr.png
+Tympole,Water,None,"round, tadpole-like Pokémon with a tan, circular face",images/Tympole.png
+Palpitoad,Water,Ground,"amphibious, bipedal Pokémon with an ovoid body",images/Palpitoad.png
+Seismitoad,Water,Ground,"bulky, aquamarine-blue, bipedal toad-like Pokémon ",images/Seismitoad.png
+Throh,Fighting,None,"bipedal, humanoid Pokémon with a bulky, red body and rocky skin",images/Throh.png
+Sawk,Fighting,None,"bipedal, humanoid Pokémon with a lean, blue body and rocky skin",images/Sawk.png
+Sewaddle,Bug,Grass,"caterpillar-like Pokémon with a broad, bitten leaf enfolding its head like a hood",images/Sewaddle.png
+Swadloon,Bug,Grass,"round, yellow Pokémon with two stubby arms inside of a cloak of leaves",images/Swadloon.png
+Leavanny,Bug,Grass,"thin, yellow, bipedal insectoid Pokémon that resembles a leaf cutter ant",images/Leavanny.png
+Venipede,Bug,Poison,insectoid Pokémon with a pronounced hump on the upper portion of its body,images/Venipede.png
+Whirlipede,Bug,Poison,"insectoid Pokémon encased in a hard, segmented shell",images/Whirlipede.png
+Scolipede,Bug,Poison,"plump, centipede-like Pokémon that usually stands with the front half of its body raised vertically off the ground",images/Scolipede.png
+Cottonee,Grass,Fairy,"white, circular Pokémon ",images/Cottonee.png
+Whimsicott,Grass,Fairy,"small, brown, bipedal Pokémon ",images/Whimsicott.png
+Petilil,Grass,None,"plant Pokémon that resembles a plant bulb, such as an onion",images/Petilil.png
+Lilligant,Grass,None,humanoid Pokémon with plant characteristics,images/Lilligant.png
+Basculin,Water,None,"green aquatic Pokémon that comes in three forms, all of which share the same basic body structure: an ovoid body that tapers toward the rear into a trapezoidal tail fin",images/Basculin.png
+Sandile,Ground,Dark,"short, quadrupedal Pokémon with a long snout and tail",images/Sandile.png
+Krokorok,Ground,Dark,"reptilian Pokémon with a mostly tan body, pink stomach, black back, and long tail",images/Krokorok.png
+Krookodile,Ground,Dark,"crocodilian Pokémon that has a thick maroon-colored body, black back, and white stomach",images/Krookodile.png
+Darumaka,Fire,None,"round, red Pokémon with short arms and legs and a stubby tail",images/Darumaka.png
+Darmanitan,Fire,None,"state, Darmanitan is a mainly red, squat ape-like Pokémon ",images/Darmanitan.png
+Maractus,Grass,None,"cactus-like Pokémon , with a pair of large ear-like extensions emerging from its head, reminiscent of cactus arms",images/Maractus.png
+Dwebble,Bug,Rock,"small, orange, hermit crab-like Pokémon with large pincers",images/Dwebble.png
+Crustle,Bug,Rock,orange Pokémon resembling an insect or crustacean,images/Crustle.png
+Scraggy,Dark,Fighting,"bipedal, lizard-like Pokémon ",images/Scraggy.png
+Scrafty,Dark,Fighting,"bipedal, lizard-like Pokémon ",images/Scrafty.png
+Sigilyph,Psychic,Flying,"multicolored, totem pole -like Pokémon , possessing a single cyan eye on its black head, as well as two similar-looking eyespots (distinguishable as such because they never blink) on its body",images/Sigilyph.png
+Yamask,Ghost,None,shadow-like Pokémon holding a golden mask that has a face from its time as a human ,images/Yamask.png
+Cofagrigus,Ghost,None,"blue and yellow sarcophagus-like Pokémon with red, menacing eyes and four ebony hands that appear to be shadows",images/Cofagrigus.png
+Tirtouga,Water,Rock,reptilian Pokémon resembling a baby leatherback sea turtle ,images/Tirtouga.png
+Carracosta,Water,Rock,"reptilian Pokémon resembling a bipedal, blue-colored sea turtle",images/Carracosta.png
+Archen,Rock,Flying,"small, bipedal Pokémon with mixed reptilian and avian traits",images/Archen.png
+Archeops,Rock,Flying,"large, avian Pokémon that bears traits of both birds and reptiles",images/Archeops.png
+Trubbish,Poison,None,"Pokémon which resembles a full, dark green garbage bag with a knot at the top that acts like ears",images/Trubbish.png
+Garbodor,Poison,None,"Pokémon which has the appearance of a pile of trash spilling out of a large, torn garbage bag",images/Garbodor.png
+Zorua,Dark,None,"slate gray, fox-like Pokémon with red and black accents",images/Zorua.png
+Zoroark,Dark,None,"bipedal, slate gray, fox-like Pokémon with crimson and black accents",images/Zoroark.png
+Minccino,Normal,None,"furry, gray chinchilla-like Pokémon with scruffs of fur on its head and neck",images/Minccino.png
+Cinccino,Normal,None,"furry, gray, chinchilla-like Pokémon ",images/Cinccino.png
+Gothita,Psychic,None,"small, humanoid Pokémon ",images/Gothita.png
+Gothorita,Psychic,None,"black, humanoid Pokémon with slim arms and legs",images/Gothorita.png
+Gothitelle,Psychic,None,humanoid Pokémon with a primarily black body,images/Gothitelle.png
+Solosis,Psychic,None,"round, green Pokémon surrounded by a darker green, gel-like substance",images/Solosis.png
+Duosion,Psychic,None,"pale green Pokémon with a large head, stubby arms, and a body that tapers to a point at the bottom",images/Duosion.png
+Reuniclus,Psychic,None,"pale green Pokémon surrounded by a blob of translucent, green gelatinous substance",images/Reuniclus.png
+Ducklett,Water,Flying,"light-blue, duckling-like Pokémon ",images/Ducklett.png
+Swanna,Water,Flying,swan -like Pokémon with primarily white plumage,images/Swanna.png
+Vanillite,Ice,None,"small Pokémon with a head covered in snow, overall resembling soft-serve vanilla ice cream in a cup or wafer cone",images/Vanillite.png
+Vanilluxe,Ice,None,"two-headed Pokémon covered in swirled, white snow that resembles two scoops of ice cream in a waffle cone",images/Vanilluxe.png
+Deerling,Normal,Grass,Pokémon that resembles a deer fawn,images/Deerling.png
+Sawsbuck,Normal,Grass,"brown and cream, deer-like Pokémon with rhomboid ears and darker ear insides",images/Sawsbuck.png
+Emolga,Electric,Flying,"white, rodent-like Pokémon resembling a flying squirrel",images/Emolga.png
+Karrablast,Bug,None,"round, bipedal Pokémon with a primarily blue carapace that comprises a horn at the tip",images/Karrablast.png
+Escavalier,Bug,Steel,"insectoid Pokémon with a head sporting the red horsehair crest of a knight's helmet, with a visor underneath it",images/Escavalier.png
+Foongus,Grass,Poison,"white, mushroom-like Pokémon with a cap that looks quite similar to a Poké Ball ",images/Foongus.png
+Amoonguss,Grass,Poison,mushroom -like Pokémon ,images/Amoonguss.png
+Frillish,Water,Ghost,jellyfish-like Pokémon resembling young royalty,images/Frillish.png
+Jellicent,Water,Ghost,large jellyfish-like Pokémon whose appearance varies based on gender,images/Jellicent.png
+Alomomola,Water,None,"pink, fishlike Pokémon with darker pink markings on its heart-shaped body and fins",images/Alomomola.png
+Joltik,Bug,Electric,tiny arachnid Pokémon ,images/Joltik.png
+Galvantula,Bug,Electric,yellow arachnid Pokémon ,images/Galvantula.png
+Ferroseed,Grass,Steel,cave-dwelling Pokémon resembling a durian ,images/Ferroseed.png
+Ferrothorn,Grass,Steel,Pokémon resembling a flattened durian,images/Ferrothorn.png
+Klink,Steel,None,Pokémon resembling two interlocking gears with six teeth each,images/Klink.png
+Klang,Steel,None,"Pokémon resembling three interlocking gears, with six teeth on the smaller two gears and eight teeth on the larger gear",images/Klang.png
+Klinklang,Steel,None,"Pokémon resembling four interlocking gears, with six teeth on the smaller two gears and eight teeth on the larger gear",images/Klinklang.png
+Tynamo,Electric,None,"short, white, eel-like Pokémon with dark, oval eyes and a red, four-point star-shaped mouth",images/Tynamo.png
+Eelektrik,Electric,None,"blue-black, eel-like Pokémon with a beige underbelly",images/Eelektrik.png
+Eelektross,Electric,None,"eel -like Pokémon that resembles a lamprey, having a prominent red, jawless sucker for a mouth with four equidistant fangs",images/Eelektross.png
+Elgyem,Psychic,None,cyan-colored extraterrestrial Pokémon with an oblong head with depressions on either side,images/Elgyem.png
+Beheeyem,Psychic,None,brown extraterrestrial Pokémon with an oblong head that features depressions on both sides,images/Beheeyem.png
+Litwick,Ghost,Fire,"small, candle -like Pokémon with a purple flame atop its head, which is powered by life energy that it absorbs",images/Litwick.png
+Lampent,Ghost,Fire,"Pokémon which has a clear, spherical head containing a bluish-purple flame and oval, yellow eyes",images/Lampent.png
+Chandelure,Ghost,Fire,Pokémon that resembles a sentient chandelier,images/Chandelure.png
+Axew,Dragon,None,"bipedal, grayish-green Pokémon with pale, straight tusks protruding from the sides of its mouth",images/Axew.png
+Fraxure,Dragon,None,"bipedal, draconic Pokémon with long, gray tusks with red tips protruding from the sides of its mouth",images/Fraxure.png
+Haxorus,Dragon,None,"bipedal Pokémon with a dark, yellow-green covering on its back and most of the front",images/Haxorus.png
+Cubchoo,Ice,None,"bipedal, ursine Pokémon with a light blue head and neck",images/Cubchoo.png
+Beartic,Ice,None,"ursine, quadrupedal Pokémon capable of standing on its hind legs",images/Beartic.png
+Cryogonal,Ice,None,"Pokémon made of ice crystals, which resembles a shiny, blue hexagonal snowflake",images/Cryogonal.png
+Shelmet,Bug,None,bivalve or snail-like Pokémon ,images/Shelmet.png
+Accelgor,Bug,None,Pokémon which has a large pink head reminiscent of a helmet that is curled in the back,images/Accelgor.png
+Stunfisk,Ground,Electric,"flat, fishlike Pokémon with a broad, mud-brown body",images/Stunfisk.png
+Mienfoo,Fighting,None,"yellow, bipedal, mustelid -like Pokémon , with round ears, red eyes, and a pink nose with a whisker on each side",images/Mienfoo.png
+Mienshao,Fighting,None,"white, long-bodied mustelid Pokémon with a small head and small, triangular ears",images/Mienshao.png
+Druddigon,Dragon,None,"large, blue, draconic Pokémon with medium-sized wings shaped like thistle leaves, although it is rarely seen flying",images/Druddigon.png
+Golett,Ground,Ghost,"artificial Pokémon that resembles a small, bipedal automaton ",images/Golett.png
+Golurk,Ground,Ghost,"artificial Pokémon that resembles a large, bipedal automaton wearing a suit of armor",images/Golurk.png
+Pawniard,Dark,Steel,"small, bipedal Pokémon with a vaguely beetle-like appearance",images/Pawniard.png
+Bisharp,Dark,Steel,"bipedal, humanoid Pokémon ",images/Bisharp.png
+Bouffalant,Normal,None,"bovine Pokémon with a large, dark afro on its head",images/Bouffalant.png
+Rufflet,Normal,Flying,small avian Pokémon with a blue body,images/Rufflet.png
+Braviary,Normal,Flying,"large, avian Pokémon with dark red feathers on its back and dark blue feathers on its underside",images/Braviary.png
+Vullaby,Dark,Flying,Pokémon that resembles a baby vulture,images/Vullaby.png
+Mandibuzz,Dark,Flying,"vulture-like Pokémon , particularly resembling a turkey vulture",images/Mandibuzz.png
+Heatmor,Fire,None,"bipedal, anteater -like Pokémon ",images/Heatmor.png
+Durant,Bug,Steel,insectoid Pokémon with a steel body that has three distinct sections,images/Durant.png
+Deino,Dark,Dragon,"small blue quadrupedal Pokémon with black fur covering its head and neck, concealing everything but its mouth from view",images/Deino.png
+Zweilous,Dark,Dragon,"dark-blue, quadrupedal Pokémon with two heads and black fur covering its necks and back",images/Zweilous.png
+Hydreigon,Dark,Dragon,"three-headed, draconic Pokémon with six thin, black wings that each end in two points on its back",images/Hydreigon.png
+Larvesta,Bug,Fire,"fuzzy, moth larva-like Pokémon ",images/Larvesta.png
+Volcarona,Bug,Fire,"large, moth-like Pokémon with four small feet",images/Volcarona.png
+Cobalion,Steel,Fighting,quadrupedal Pokémon that possesses traits of stags and goats,images/Cobalion.png
+Terrakion,Rock,Fighting,"bovine, quadrupedal Pokémon ",images/Terrakion.png
+Virizion,Grass,Fighting,"stag or antelope -like, quadrupedal Pokémon that is primarily green",images/Virizion.png
+Tornadus,Flying,None,"Tornadus is a green, muscular humanoid Pokémon , which resembles a genie",images/Tornadus.png
+Thundurus,Electric,Flying,"Thundurus is a blue, muscular humanoid Pokémon , which resembles a genie",images/Thundurus.png
+Reshiram,Dragon,Fire,"white, bipedal Pokémon with draconic, avian, and mammalian traits",images/Reshiram.png
+Zekrom,Dragon,Electric,"black, bipedal Pokémon resembling a saurian winged dragon, with a primarily charcoal-colored hide and pure black patches on various portions of its body",images/Zekrom.png
+Landorus,Ground,Flying,"Landorus is an orange, muscular humanoid Pokémon , which resembles a genie",images/Landorus.png
+Kyurem,Dragon,Ice,"gray and blue, bipedal Pokémon of indefinable but seemingly draconic basis",images/Kyurem.png
+Keldeo,Water,Fighting,"quadrupedal, colt-like Pokémon with a cream-colored body",images/Keldeo.png
+Meloetta,Normal,Psychic,"Pokémon that has a femininely anthropomorphic figure with musical bar -style streaks in its hair, quarter notes (crotchets) (♩) for its arms and hands and pupil-less eyes resembling whole notes (semibreves)",images/Meloetta.png
+Genesect,Bug,Steel,"bipedal, insectoid Pokémon with a metal body and a saucer-shaped head",images/Genesect.png
+Chespin,Grass,None,"bipedal, mammalian Pokémon ",images/Chespin.png
+Quilladin,Grass,None,"bipedal, mammalian Pokémon with some plantlike features",images/Quilladin.png
+Chesnaught,Grass,Fighting,"bipedal, mammalian Pokémon with some plantlike features",images/Chesnaught.png
+Fennekin,Fire,None,"small, quadrupedal fox-like Pokémon ",images/Fennekin.png
+Braixen,Fire,None,"bipedal, fox-like Pokémon ",images/Braixen.png
+Delphox,Fire,Psychic,"bipedal, fox-like Pokémon ",images/Delphox.png
+Froakie,Water,None,"quadrupedal, frog -like Pokémon ",images/Froakie.png
+Frogadier,Water,None,"light-blue, bipedal, frog -like Pokémon ",images/Frogadier.png
+Greninja,Water,Dark,"bipedal, frog -like Pokémon ",images/Greninja.png
+Bunnelby,Normal,None,"small, gray, rabbit-like Pokémon ",images/Bunnelby.png
+Diggersby,Normal,Ground,"bipedal Pokémon that resembles a large, portly gray rabbit",images/Diggersby.png
+Fletchling,Normal,Flying,"small, avian Pokémon similar in appearance to a robin ",images/Fletchling.png
+Fletchinder,Fire,Flying,avian Pokémon with predominantly orange and black plumage,images/Fletchinder.png
+Talonflame,Fire,Flying,avian Pokémon that closely resembles a falcon,images/Talonflame.png
+Scatterbug,Bug,None,black larval Pokémon with a relatively large head,images/Scatterbug.png
+Spewpa,Bug,None,"cocoon-like Pokémon mostly hidden by sharp white fur with square particles of red, black, and pale yellow in and around the fur",images/Spewpa.png
+Vivillon,Bug,Flying,butterfly-like Pokémon with wings that come in a large variety of patterns,images/Vivillon.png
+Litleo,Fire,Normal,"quadrupedal, leonine Pokémon ",images/Litleo.png
+Pyroar,Fire,Normal,"quadrupedal, leonine Pokémon ",images/Pyroar.png
+Flabébé,Fairy,None,"small, fairy -like Pokémon ",images/Flabébé.png
+Floette,Fairy,None,"small, fairy -like Pokémon ",images/Floette.png
+Florges,Fairy,None,"slender, nymph -like Pokémon ",images/Florges.png
+Skiddo,Grass,None,"quadrupedal, goat -like Pokémon covered with shaggy, dark brown fur",images/Skiddo.png
+Gogoat,Grass,None,"quadrupedal, hooved Pokémon similar to a goat",images/Gogoat.png
+Pancham,Fighting,None,"bipedal, mammalian Pokémon that resembles a young panda",images/Pancham.png
+Pangoro,Fighting,Dark,large bipedal Pokémon resembling a humanoid panda bear,images/Pangoro.png
+Furfrou,Normal,None,"quadrupedal, canine Pokémon with thick, white fur that covers its black body apart from its paws and face",images/Furfrou.png
+Espurr,Psychic,None,"bipedal, feline Pokémon ",images/Espurr.png
+Meowstic,Psychic,None,"bipedal, feline Pokémon whose appearance differs drastically between genders",images/Meowstic.png
+Honedge,Steel,Ghost,Pokémon that resembles a sword from medieval times,images/Honedge.png
+Doublade,Steel,Ghost,Pokémon composed of two swords,images/Doublade.png
+Aegislash,Steel,Ghost,Pokémon whose body resembles a golden sword,images/Aegislash.png
+Spritzee,Fairy,None,"pink, avian Pokémon ",images/Spritzee.png
+Aromatisse,Fairy,None,"bipedal, semi-humanoid Pokémon ",images/Aromatisse.png
+Swirlix,Fairy,None,"small, round Pokémon covered with fluffy white fur",images/Swirlix.png
+Slurpuff,Fairy,None,"white, bipedal Pokémon ",images/Slurpuff.png
+Inkay,Dark,Psychic,"blue, amphibious, squid-like Pokémon ",images/Inkay.png
+Malamar,Dark,Psychic,amphibious Pokémon that resembles an upside-down squid,images/Malamar.png
+Binacle,Rock,Water,Pokémon that resembles a goose barnacle,images/Binacle.png
+Barbaracle,Rock,Water,"bipedal Pokémon comprising seven individual Binacle units, multiplied from two through Evolution ",images/Barbaracle.png
+Skrelp,Poison,Water,brown aquatic Pokémon that resembles a common sea dragon ,images/Skrelp.png
+Dragalge,Poison,Dragon,aquatic Pokémon that resembles a common sea dragon ,images/Dragalge.png
+Clauncher,Water,None,crustacean Pokémon that resembles a bright blue shrimp ,images/Clauncher.png
+Clawitzer,Water,None,crustacean Pokémon that resembles a bright blue shrimp ,images/Clawitzer.png
+Helioptile,Electric,Normal,"bipedal, lizard-like Pokémon ",images/Helioptile.png
+Heliolisk,Electric,Normal,bipedal Pokémon that resembles a yellow lizard,images/Heliolisk.png
+Tyrunt,Rock,Dragon,"bipedal, dinosaurian Pokémon that resembles a large theropod ",images/Tyrunt.png
+Tyrantrum,Rock,Dragon,"bipedal, dinosaurian Pokémon that resembles a large theropod ",images/Tyrantrum.png
+Amaura,Rock,Ice,"quadrupedal, dinosaurian Pokémon that resembles a sauropod ",images/Amaura.png
+Aurorus,Rock,Ice,"quadrupedal, dinosaurian Pokémon that resembles a sauropod ",images/Aurorus.png
+Sylveon,Fairy,None,"quadrupedal, mammalian Pokémon covered with pale cream-colored fur with pink feet, ears, and tail",images/Sylveon.png
+Hawlucha,Fighting,Flying,"bipedal, birdlike Pokémon with colorful plumage",images/Hawlucha.png
+Dedenne,Electric,Fairy,"bipedal, orange, rodent-like Pokémon with a round body",images/Dedenne.png
+Carbink,Rock,Fairy,"gray, rock-like Pokémon with a conical body",images/Carbink.png
+Goomy,Dragon,None,Pokémon that resembles a slug or a slime with beady black eyes,images/Goomy.png
+Sliggoo,Dragon,None,Pokémon that resembles a snail ,images/Sliggoo.png
+Goodra,Dragon,None,"bipedal, draconic Pokémon that is coated with slime",images/Goodra.png
+Klefki,Steel,Fairy,"small, grayish-white Pokémon that resembles a key ring with four keys",images/Klefki.png
+Phantump,Ghost,Grass,ghostly Pokémon possessing a tree stump,images/Phantump.png
+Trevenant,Ghost,Grass,ghostly Pokémon resembling a slender brown tree,images/Trevenant.png
+Pumpkaboo,Ghost,Grass,ghostly pumpkin-like Pokémon that varies dramatically in size,images/Pumpkaboo.png
+Gourgeist,Ghost,Grass,ghostly gourd-like Pokémon that varies dramatically in size,images/Gourgeist.png
+Bergmite,Ice,None,"quadrupedal Pokémon with a white, round body and nubby legs",images/Bergmite.png
+Avalugg,Ice,None,massive Pokémon covered almost entirely in semi-transparent ice,images/Avalugg.png
+Noibat,Flying,Dragon,pale purple bat-like Pokémon ,images/Noibat.png
+Noivern,Flying,Dragon,"large, draconic Pokémon that resembles a bat",images/Noivern.png
+Xerneas,Fairy,None,"quadrupedal, stag-like Pokémon with four pairs of antlers",images/Xerneas.png
+Yveltal,Dark,Flying,large Pokémon with both avian and draconic traits,images/Yveltal.png
+Zygarde,Dragon,Ground,"green and black Pokémon composed of smaller units known as Zygarde Cores and Zygarde Cells , who collectively define its appearance and power by assembling in different percentages",images/Zygarde.png
+Diancie,Rock,Fairy,small Pokémon with a vaguely humanoid appearance,images/Diancie.png
+Hoopa,Psychic,Ghost,a light-purple Pokémon with a vaguely humanoid appearance,images/Hoopa.png
+Volcanion,Fire,Water,"primarily maroon, quadrupedal Pokémon ",images/Volcanion.png
+Rowlet,Grass,Flying,"small, avian Pokémon resembling a young owl with a round body and short legs",images/Rowlet.png
+Dartrix,Grass,Flying,avian Pokémon that resembles an owl,images/Dartrix.png
+Decidueye,Grass,Ghost,"tall, avian Pokémon that resembles an owl",images/Decidueye.png
+Litten,Fire,None,"quadrupedal, feline Pokémon covered with primarily black fur",images/Litten.png
+Torracat,Fire,None,"quadrupedal, feline Pokémon ",images/Torracat.png
+Incineroar,Fire,Dark,humanoid feline Pokémon with a muscular build,images/Incineroar.png
+Popplio,Water,None,pinniped Pokémon that is primarily blue,images/Popplio.png
+Brionne,Water,None,"light blue, pinniped Pokémon with three ruffle-like growths around its body",images/Brionne.png
+Primarina,Water,Fairy,marine Pokémon that resembles a cross between a sea lion and a mermaid,images/Primarina.png
+Pikipek,Normal,Flying,avian Pokémon with black plumage,images/Pikipek.png
+Trumbeak,Normal,Flying,avian Pokémon with black feathers,images/Trumbeak.png
+Toucannon,Normal,Flying,"avian Pokémon with black feathers and a prominent beak similar to a toucan , with the upper part being larger than the lower part, or the mandible",images/Toucannon.png
+Yungoos,Normal,None,long-bodied Pokémon similar to a mongoose,images/Yungoos.png
+Gumshoos,Normal,None,long-bodied mammalian Pokémon similar to a mongoose,images/Gumshoos.png
+Grubbin,Bug,None,"small, insectoid Pokémon ",images/Grubbin.png
+Charjabug,Bug,Electric,"small, cuboid Pokémon resembling an insect",images/Charjabug.png
+Vikavolt,Bug,Electric,beetle-like Pokémon with a large pair of mandibles,images/Vikavolt.png
+Crabrawler,Fighting,None,crustacean Pokémon that resembles a crab ,images/Crabrawler.png
+Crabominable,Fighting,Ice,crustacean Pokémon that resembles a yeti crab ,images/Crabominable.png
+Oricorio,Fire,Flying,avian Pokémon that can change between four forms by consuming different kinds of nectar,images/Oricorio.png
+Cutiefly,Bug,Fairy,tiny Pokémon with a pair of comparatively large wings,images/Cutiefly.png
+Ribombee,Bug,Fairy,"tiny, insectoid Pokémon with a large head, slightly smaller body, and thin arms and legs",images/Ribombee.png
+Rockruff,Rock,None,"quadrupedal, canine Pokémon ",images/Rockruff.png
+Lycanroc,Rock,None,canine Pokémon resembling a wolf,images/Lycanroc.png
+Wishiwashi,Water,None,fishlike Pokémon who can switch between two forms depending on the situation,images/Wishiwashi.png
+Mareanie,Poison,Water,"echinoderm Pokémon with a purple, stalk-like body and head",images/Mareanie.png
+Toxapex,Poison,Water,"echinoderm Pokémon with twelve large, starfish-like legs sprouting from the top of its small head",images/Toxapex.png
+Mudbray,Ground,None,"quadrupedal, equine Pokémon resembling a small donkey ",images/Mudbray.png
+Mudsdale,Ground,None,"large, equine Pokémon with short, brown fur and a black-and-red mane and tail",images/Mudsdale.png
+Dewpider,Water,Bug,Pokémon resembling a spider with a water bubble over its head,images/Dewpider.png
+Araquanid,Water,Bug,arachnoid Pokémon with a water bubble around its head,images/Araquanid.png
+Fomantis,Grass,None,"small, plantlike Pokémon ",images/Fomantis.png
+Lurantis,Grass,None,plantlike Pokémon that resembles a mantis,images/Lurantis.png
+Morelull,Grass,Fairy,"small, white Pokémon similar to a mushroom",images/Morelull.png
+Shiinotic,Grass,Fairy,Pokémon that resembles a large mushroom ,images/Shiinotic.png
+Salandit,Poison,Fire,"small, black Pokémon resembling a salamander or lizard",images/Salandit.png
+Salazzle,Poison,Fire,dark gray Pokémon resembling a salamander or lizard,images/Salazzle.png
+Stufful,Normal,Fighting,"small, quadrupedal Pokémon resembling a bear cub",images/Stufful.png
+Bewear,Normal,Fighting,black and pink Pokémon resembling a bipedal bear,images/Bewear.png
+Bounsweet,Grass,None,small Pokémon resembling a mangosteen,images/Bounsweet.png
+Steenee,Grass,None,"bipedal, plantlike Pokémon with a humanoid appearance",images/Steenee.png
+Tsareena,Grass,None,"bipedal, plantlike Pokémon with a humanoid appearance",images/Tsareena.png
+Comfey,Fairy,None,"small, light green Pokémon with several flowers surrounding it",images/Comfey.png
+Oranguru,Normal,Psychic,simian Pokémon resembling an orangutan,images/Oranguru.png
+Passimian,Fighting,None,black-and-white Pokémon resembling a powerfully built lemur with broad shoulders,images/Passimian.png
+Wimpod,Bug,Water,"small, arthropod Pokémon ",images/Wimpod.png
+Golisopod,Bug,Water,"large, arthropod Pokémon with a hunched, humanoid posture",images/Golisopod.png
+Sandygast,Ghost,Ground,Pokémon formed from sand,images/Sandygast.png
+Palossand,Ghost,Ground,Pokémon resembling a yellowish sand castle with gray pebbles along the base,images/Palossand.png
+Pyukumuku,Water,None,"echinoderm Pokémon with an ovoid, black body",images/Pyukumuku.png
+Type: Null,Normal,None,"a quadrupedal, chimeric Pokémon with traits from a variety of creatures",images/Type:_Null.png
+Silvally,Normal,None,"quadrupedal, chimeric Pokémon with traits from a variety of creatures, with an appearance nearly identical to its pre-Evolution, Type: Null ",images/Silvally.png
+Minior,Rock,Flying,spherical Pokémon with two forms: one form with a rocky outer coating and the other with its core exposed,images/Minior.png
+Komala,Normal,None,blue-gray Pokémon similar to a koala ,images/Komala.png
+Turtonator,Fire,Dragon,"bipedal, turtle-like Pokémon with a spiny shell",images/Turtonator.png
+Togedemaru,Electric,Steel,"spherical, rodent-like Pokémon ",images/Togedemaru.png
+Mimikyu,Ghost,Fairy,small Pokémon whose body is almost entirely hidden under an old rag,images/Mimikyu.png
+Bruxish,Water,Psychic,fishlike Pokémon with a thick skin covered in colorful scales and fins,images/Bruxish.png
+Drampa,Normal,Dragon,serpentine Pokémon similar to a Chinese dragon ,images/Drampa.png
+Dhelmise,Ghost,Grass,"Pokémon made up of an anchor and a ship's wheel, held together by a mass of green seaweed",images/Dhelmise.png
+Jangmo-o,Dragon,None,"small, quadrupedal Pokémon similar to a dinosaur",images/Jangmo-o.png
+Hakamo-o,Dragon,Fighting,"bipedal, reptilian Pokémon with many scaly plates",images/Hakamo-o.png
+Kommo-o,Dragon,Fighting,"bipedal, reptilian Pokémon covered in scaly armor as hard as steel",images/Kommo-o.png
+Tapu Koko,Electric,Fairy,a vaguely rooster-like Legendary Pokémon ,images/Tapu_Koko.png
+Tapu Lele,Psychic,Fairy,a vaguely butterfly-like Legendary Pokémon ,images/Tapu_Lele.png
+Tapu Bulu,Grass,Fairy,a vaguely bull-like Legendary Pokémon ,images/Tapu_Bulu.png
+Tapu Fini,Water,Fairy,a vaguely swordfish-like Legendary Pokémon ,images/Tapu_Fini.png
+Cosmog,Psychic,None,small Pokémon with a gaseous body similar to a nebula ,images/Cosmog.png
+Cosmoem,Psychic,None,"Pokémon in the shape of a translucent, dark-blue orb with a starscape pattern set in a golden shell-like structure",images/Cosmoem.png
+Solgaleo,Psychic,Steel,"large, white Pokémon resembling a lion",images/Solgaleo.png
+Lunala,Psychic,Ghost,"large Pokémon resembling a skeletal, legless bat",images/Lunala.png
+Nihilego,Rock,Poison,Ultra Beast that resembles a jellyfish,images/Nihilego.png
+Buzzwole,Bug,Fighting,"Ultra Beast that resembles a large, anthropomorphic mosquito",images/Buzzwole.png
+Pheromosa,Bug,Fighting,Ultra Beast that resembles a feminine anthropomorphic cockroach,images/Pheromosa.png
+Xurkitree,Electric,None,very tall Ultra Beast that resembles a vaguely humanoid mass of electrical wiring,images/Xurkitree.png
+Celesteela,Steel,Flying,"large, vaguely humanoid Ultra Beast with a bodily construction that resembles a cross between a space shuttle and a bamboo shoot",images/Celesteela.png
+Kartana,Grass,Steel,small Ultra Beast that resembles an origami human,images/Kartana.png
+Guzzlord,Dark,Dragon,"massive, black Ultra Beast ",images/Guzzlord.png
+Necrozma,Psychic,None,vaguely humanoid Pokémon whose body appears to be constructed out of a black crystalline material,images/Necrozma.png
+Magearna,Steel,Fairy,"metallic, bipedal, and artificial Pokémon ",images/Magearna.png
+Marshadow,Fighting,Ghost,humanoid Pokémon that appears to be made of smoky gray shadows,images/Marshadow.png
+Poipole,Poison,None,"small, purple Ultra Beast ",images/Poipole.png
+Naganadel,Poison,Dragon,Ultra Beast that has both draconic and insectoid features,images/Naganadel.png
+Stakataka,Rock,Steel,"Ultra Beast composed of many dark gray, stone lifeforms stacked together to form a four-sided tower with a spindly leg on each corner",images/Stakataka.png
+Blacephalon,Fire,Ghost,"colorful, humanoid Ultra Beast ",images/Blacephalon.png
+Zeraora,Electric,None,"bipedal, feline Pokémon with primarily yellow and black fur",images/Zeraora.png
+Meltan,Steel,None,small Pokémon with a silvery body of liquid metal,images/Meltan.png
+Melmetal,Steel,None,"large, silver Pokémon with a vaguely humanoid build that consists mostly of liquid metal",images/Melmetal.png
+Grookey,Grass,None,"small, monkey-like Pokémon with a green body, a brown tail, brown wedge-shaped ears, orange hands and feet, and an orange snout",images/Grookey.png
+Thwackey,Grass,None,"bipedal, humanoid monkey Pokémon with a light-green body, and lighter-green markings on its face and chest",images/Thwackey.png
+Rillaboom,Grass,None,bipedal Pokémon resembling a gorilla ,images/Rillaboom.png
+Scorbunny,Fire,None,"rabbit-like Pokémon that has a predominantly white body with orange and yellow markings on its ears, toes, and neck",images/Scorbunny.png
+Raboot,Fire,None,"humanoid, rabbit -like Pokémon ",images/Raboot.png
+Cinderace,Fire,None,"bipedal, rabbit -like Pokémon ",images/Cinderace.png
+Sobble,Water,None,small lizard-like Pokémon ,images/Sobble.png
+Drizzile,Water,None,"slim, lizard -like Pokémon ",images/Drizzile.png
+Inteleon,Water,None,"bipedal, reptilian Pokémon that resembles a chameleon",images/Inteleon.png
+Skwovet,Normal,None,squirrel -like Pokémon ,images/Skwovet.png
+Greedent,Normal,None,"bipedal, squirrel-like Pokémon with a tan and brown plump body, a buck tooth, orange nose, stumpy limbs, and a huge tail twice as long as its body",images/Greedent.png
+Rookidee,Flying,None,"small, birdlike Pokémon that is primarily dark blue, including its wings, tail, back and part of its head",images/Rookidee.png
+Corvisquire,Flying,None,"crow-like, avian Pokémon ",images/Corvisquire.png
+Corviknight,Flying,Steel,"large, avian Pokémon resembling a raven",images/Corviknight.png
+Blipbug,Bug,None,insectoid Pokémon ,images/Blipbug.png
+Dottler,Bug,Psychic,insectoid Pokémon ,images/Dottler.png
+Orbeetle,Bug,Psychic,beetle-like Pokémon with a large head that resembles the body of a ladybug,images/Orbeetle.png
+Nickit,Dark,None,orange-maroon fox-like Pokémon with a slender body and a large head relative to its body size,images/Nickit.png
+Thievul,Dark,None,"quadrupedal, orange-maroon vulpine Pokémon with a moderate build, slender limbs, and a long tail",images/Thievul.png
+Gossifleur,Grass,None,"small, plantlike Pokémon with a large, yellow flower on its head",images/Gossifleur.png
+Eldegoss,Grass,None,plant-like Pokémon ,images/Eldegoss.png
+Wooloo,Normal,None,black ovine Pokémon with a thick coat of white wool that makes it look spherical,images/Wooloo.png
+Dubwool,Normal,None,"ovine Pokémon , with most of its body covered by a round coat of white wool with some black patches around it",images/Dubwool.png
+Chewtle,Water,None,quadrupedal teal turtle -like Pokémon with a large head bigger than its body,images/Chewtle.png
+Drednaw,Water,Rock,"large quadrupedal Pokémon resembling a turtle , with a shell made of rock",images/Drednaw.png
+Yamper,Electric,None,"quadrupedal, canine Pokémon ",images/Yamper.png
+Boltund,Electric,None,"quadrupedal, canine Pokémon ",images/Boltund.png
+Rolycoly,Rock,None,Pokémon which resembles a small piece of coal,images/Rolycoly.png
+Carkol,Rock,Fire,Pokémon which resembles a minecart,images/Carkol.png
+Coalossal,Rock,Fire,Pokémon which resembles a massive goliath with a body of coal ,images/Coalossal.png
+Applin,Grass,Dragon,"small, worm-like Pokémon with a light green body and a dark green underside",images/Applin.png
+Flapple,Grass,Dragon,"green, worm-like dragon Pokémon with a light green underside and yellow eyes",images/Flapple.png
+Appletun,Grass,Dragon,dragon-like Pokémon whose body is reminiscent of apple pie,images/Appletun.png
+Silicobra,Ground,None,Pokémon which resembles a small snake,images/Silicobra.png
+Sandaconda,Ground,None,"tan serpent Pokémon with a black and brown pattern all over its body, resembling cracked earth",images/Sandaconda.png
+Cramorant,Flying,Water,blue avian Pokémon resembling a cormorant,images/Cramorant.png
+Arrokuda,Water,None,brown and tan fish Pokémon resembling a barracuda,images/Arrokuda.png
+Barraskewda,Water,None,fishlike Pokémon with a long body and tapered head,images/Barraskewda.png
+Toxel,Electric,Poison,"small, quadrupedal, purple, lizard-like baby Pokémon ",images/Toxel.png
+Toxtricity,Electric,Poison,"bipedal, lizard or salamander-like Pokémon with two forms",images/Toxtricity.png
+Sizzlipede,Fire,Bug,"insectoid Pokémon with a long, flat body",images/Sizzlipede.png
+Centiskorch,Fire,Bug,"flat, centipede -like Pokémon ",images/Centiskorch.png
+Clobbopus,Fighting,None,"small, beige cephalopod Pokémon ",images/Clobbopus.png
+Grapploct,Fighting,None,"blue, amphibious, cephalopod Pokémon with a yellow jagged eyemask-like marking, suckers, and what appears to be a breathing organ on the left side of its head, which can also be used to squirt out ink and perform special moves",images/Grapploct.png
+Sinistea,Ghost,None,"Pokémon said to be created when a lonely spirit possesses a cold, leftover cup of tea",images/Sinistea.png
+Polteageist,Ghost,None,Pokémon made of black tea,images/Polteageist.png
+Hatenna,Psychic,None,small Pokémon with a round pink body and a pair of small feet,images/Hatenna.png
+Hattrem,Psychic,None,"small, vaguely humanoid Pokémon with a pink body and a large, light blue mass of hair surrounding its head",images/Hattrem.png
+Hatterene,Psychic,Fairy,"small humanoid Pokémon with a thin, white body",images/Hatterene.png
+Impidimp,Dark,Fairy,"small, fuchsia Pokémon with a large head, small body, and wiry limbs",images/Impidimp.png
+Morgrem,Dark,Fairy,"somewhat humanoid Pokémon , with a magenta upper body and a light green lower body divided by a zig-zag line",images/Morgrem.png
+Grimmsnarl,Dark,Fairy,"green-skinned humanoid Pokémon mostly covered in long, dark purple hair, except for part of its face, its abdomen, its feet, and a small red patch on its chest",images/Grimmsnarl.png
+Obstagoon,Dark,Normal,"black-and-white, bipedal Pokémon ",images/Obstagoon.png
+Perrserker,Steel,None,bipedal feline Pokémon ,images/Perrserker.png
+Cursola,Ghost,None,coral-like Pokémon ,images/Cursola.png
+Sirfetch'd,Fighting,None,"avian Pokémon that resembles a white duck, standing no taller than its pre- evolved form Farfetch'd and retaining its yellow beak, legs, webbed feet, brown eyes, black eyebrow-like marking, and its stubby tail",images/Sirfetch'd.png
+Mr. Rime,Ice,Psychic,,images/Mr._Rime.png
+Runerigus,Ground,Ghost,"Pokémon composed of an oblong, irregularly-shaped clay slab, with an outline of a stylized serpent with sharp teeth painted onto it in red",images/Runerigus.png
+Milcery,Fairy,None,small cream-colored Pokémon that resembles a splash of milk,images/Milcery.png
+Alcremie,Fairy,None,vaguely humanoid Pokémon with a body made of whipped cream,images/Alcremie.png
+Falinks,Fighting,None,"group of small, bipedal Pokémon ",images/Falinks.png
+Pincurchin,Electric,None,"echinoderm Pokémon with a black, sea urchin-like body",images/Pincurchin.png
+Snom,Ice,Bug,"small, larval Pokémon ",images/Snom.png
+Frosmoth,Ice,Bug,"white, moth -like Pokémon with a round body, of which the upper half is thicker, giving it the appearance of a ruff",images/Frosmoth.png
+Stonjourner,Rock,None,"tall Pokémon made of rock, resembling Stonehenge ",images/Stonjourner.png
+Eiscue,Ice,None,"medium-sized, penguin -like Pokémon with a large ice cube encasing its head",images/Eiscue.png
+Indeedee,Psychic,Normal,dark purple and white bipedal Pokémon that differs in appearance depending on their gender,images/Indeedee.png
+Morpeko,Electric,Dark,"short, chubby rodent Pokémon with two forms",images/Morpeko.png
+Cufant,Steel,None,roughly spherical elephantine Pokémon with a body made of copper,images/Cufant.png
+Copperajah,Steel,None,"large, cuboid, elephantine Pokémon with a dark green body and a light teal underbelly",images/Copperajah.png
+Dracozolt,Electric,Dragon,hybrid fossil Pokémon ,images/Dracozolt.png
+Arctozolt,Electric,Ice,hybrid fossil Pokémon ,images/Arctozolt.png
+Dracovish,Water,Dragon,hybrid fossil Pokémon ,images/Dracovish.png
+Arctovish,Water,Ice,fish-plesiosaur hybrid fossil Pokémon ,images/Arctovish.png
+Duraludon,Steel,Dragon,"tall bipedal dinosaur-like Pokémon with large feet, a chunky tail, and a head integrated into its neck",images/Duraludon.png
+Dreepy,Dragon,Ghost,"small, green Pokémon resembling a reptile or amphibian",images/Dreepy.png
+Drakloak,Dragon,Ghost,"Pokémon which resembles a lizard, with a wide, black-colored head with two vertical horns and two pinkish-red triangle-shaped stripes on either side",images/Drakloak.png
+Dragapult,Dragon,Ghost,draconic Pokémon ,images/Dragapult.png
+Zacian,Fairy,None,"of Many Battles form, Zacian is a large cyan lupine Pokémon with yellow eyes, a tan underside, a lean frame, a pink tail, and pink braids going down the side of its body",images/Zacian.png
+Zamazenta,Fighting,None,"of Many Battles form, Zamazenta is a large magenta lupine Pokémon with yellow eyes, a bulky frame, and a ponytail on its head",images/Zamazenta.png
+Eternatus,Poison,Dragon,"gigantic, draconic alien Pokémon ",images/Eternatus.png
+Kubfu,Fighting,None,"small, bear-like Pokémon ",images/Kubfu.png
+Urshifu,Fighting,Dark,"large, bipedal Pokémon resembling a humanoid black bear with a wushu motif",images/Urshifu.png
+Zarude,Dark,Grass,simian Pokémon resembling a baboon or mandrill,images/Zarude.png
+Regieleki,Electric,None,electric golem-like Pokémon made mostly of electric energy generated by a single organ,images/Regieleki.png
+Regidrago,Dragon,None,"spherical, golem-like Pokémon ",images/Regidrago.png
+Glastrier,Ice,None,equine Pokémon with a white coat and has light-blue ice covering parts of its body,images/Glastrier.png
+Spectrier,Ghost,None,equine Pokémon with black fur and a purple marking covering the right side of its face extending to the base of its ears,images/Spectrier.png
+Calyrex,Psychic,Grass,bipedal Pokémon with legs approximately twice as long as its torso,images/Calyrex.png
+Wyrdeer,Normal,Psychic,snow deer-like Pokémon ,images/Wyrdeer.png
+Kleavor,Bug,Rock,mantis-like insect Pokémon with a craggy exoskeleton featuring a rock-like composition,images/Kleavor.png
+Ursaluna,Ground,Normal,"large, quadrupedal dark brown bearlike Pokémon with a gray pelt around its large, humped back, paws, and round tail",images/Ursaluna.png
+Basculegion,Water,Ghost,"large, green, fish-like Pokémon ",images/Basculegion.png
+Sneasler,Fighting,Poison,bipedal Pokémon that resembles both a cat and a weasel,images/Sneasler.png
+Overqwil,Dark,Poison,"large, spherical piscine Pokémon that resides in the sea",images/Overqwil.png
+Enamorus,Fairy,Flying,"Enamorus is a pink, slim humanoid Pokémon , which resembles a genie",images/Enamorus.png
+Sprigatito,Grass,None,quadrupedal feline Pokémon covered in pale green fur,images/Sprigatito.png
+Floragato,Grass,None,"bipedal, feline Pokémon",images/Floragato.png
+Meowscarada,Grass,Dark,"humanoid lynx Pokémon with light green fur covering most of its body—stopping just above its long, dark green legs—and a short, fluffy tail",images/Meowscarada.png
+Fuecoco,Fire,None,bipedal crocodilian Pokémon with a mostly red body and a white stomach and face,images/Fuecoco.png
+Crocalor,Fire,None,"bipedal, crocodilian Pokémon",images/Crocalor.png
+Skeledirge,Fire,Ghost,"large, red, crocodilian Pokémon covered in rectangular scales",images/Skeledirge.png
+Quaxly,Water,None,white duckling-like Pokémon,images/Quaxly.png
+Quaxwell,Water,None,"white, duck-like Pokémon",images/Quaxwell.png
+Quaquaval,Water,Fighting,humanoid avian Pokémon resembling a waterfowl,images/Quaquaval.png
+Lechonk,Normal,None,stout Pokémon resembling a hog,images/Lechonk.png
+Oinkologne,Normal,None,"quadrupedal Pokémon resembling a hog, with differing physiques between the male and the female",images/Oinkologne.png
+Tarountula,Bug,None,lime-green arachnid Pokémon whose body is wrapped in a ball of white threads that it secretes from its rear,images/Tarountula.png
+Spidops,Bug,None,arachnoid Pokémon resembling a net-casting spider,images/Spidops.png
+Nymble,Bug,None,"gray, oblong, insectoid Pokémon resembling a grasshopper, with dark gray colorations on its face, back, and legs",images/Nymble.png
+Lokix,Bug,Dark,"bipedal, insectoid Pokémon which resembles a locust",images/Lokix.png
+Pawmi,Electric,None,"small, quadrupedal, rodent-like Pokémon that has a body that is almost entirely orange, with cream colorations on its lower forelimbs, snout, and tail, and green on the insides of its ears",images/Pawmi.png
+Pawmo,Electric,Fighting,"stout, bipedal, rodent-like Pokémon",images/Pawmo.png
+Pawmot,Electric,Fighting,"stout, bipedal, rodent-like Pokémon that has a body that is almost entirely orange, with tan colorations on its forepaws, snout, and long, fluffy tail, and green on the insides of its ears",images/Pawmot.png
+Tandemaus,Normal,None,"Pokémon comprising two separate mouse-like rodent Pokémon which work together as one, much like Exeggcute or Falinks ",images/Tandemaus.png
+Maushold,Normal,None,"group of three or four separate mouse-like rodent Pokémon which work together as one, similar to Exeggcute , Falinks , or its pre- evolved form Tandemaus ",images/Maushold.png
+Fidough,Fairy,None,small canine Pokémon with a large head and stubby legs,images/Fidough.png
+Dachsbun,Fairy,None,"stout, canine Pokémon with an elongated body",images/Dachsbun.png
+Smoliv,Grass,Normal,small Pokémon resembling an olive,images/Smoliv.png
+Dolliv,Grass,Normal,green plant Pokémon resembling a human wearing a dress,images/Dolliv.png
+Arboliva,Grass,Normal,Pokémon resembling a small olive tree,images/Arboliva.png
+Squawkabilly,Normal,Flying,avian Pokémon that resembles a parrot ,images/Squawkabilly.png
+Nacli,Rock,None,Pokémon composed of rock salt,images/Nacli.png
+Naclstack,Rock,None,quadrupedal Pokémon whose body is made of rock salt,images/Naclstack.png
+Garganacl,Rock,None,"large, bipedal Pokémon primarily made up of compact rock salt and sedimentary rock",images/Garganacl.png
+Charcadet,Fire,None,humanoid Pokémon said to have been born from burnt charcoal,images/Charcadet.png
+Armarouge,Fire,Psychic,"bipedal, humanoid Pokémon",images/Armarouge.png
+Ceruledge,Fire,Ghost,"bipedal, humanoid Pokémon",images/Ceruledge.png
+Tadbulb,Electric,None,small amphibian Pokémon with a spherical yellow head that takes up most of its body,images/Tadbulb.png
+Bellibolt,Electric,None,"large, rotund, amphibian Pokémon",images/Bellibolt.png
+Wattrel,Electric,Flying,tiny avian Pokémon,images/Wattrel.png
+Kilowattrel,Electric,Flying,large avian Pokémon,images/Kilowattrel.png
+Maschiff,Dark,None,"brown, quadrupedal, canine Pokémon, with a dark gray snout and underside",images/Maschiff.png
+Mabosstiff,Dark,None,"large, canine Pokémon",images/Mabosstiff.png
+Shroodle,Poison,Normal,"tiny shrew-like Pokémon with an almost hemispherical body, having a stubby tail and four small white feet with gray paw pads",images/Shroodle.png
+Grafaiai,Poison,Normal,short primate Pokémon resembling a lemur — such as the aye-aye — or a loris ,images/Grafaiai.png
+Bramblin,Grass,Ghost,Pokémon that resembles a tumbleweed,images/Bramblin.png
+Brambleghast,Grass,Ghost,"tumbleweed-like Pokémon that is similar to its pre-Evolution Bramblin , only larger and with more thorns",images/Brambleghast.png
+Toedscool,Ground,Grass,Pokémon that is similar to a mushroom,images/Toedscool.png
+Toedscruel,Ground,Grass,"large mushroom-like Pokémon whose physical appearance heavily resembles Tentacruel , although the two species are biologically unrelated",images/Toedscruel.png
+Klawf,Rock,None,crustacean Pokémon,images/Klawf.png
+Capsakid,Grass,None,"short, green, bipedal plant Pokémon with no arms and a very short, stubby tail",images/Capsakid.png
+Scovillain,Grass,Fire,"monstrous, bipedal Pokémon ",images/Scovillain.png
+Rellor,Bug,None,"small, brown, beetle-like Pokémon",images/Rellor.png
+Rabsca,Bug,Psychic,"teal, metallic, beetle-like Pokémon that perpetually floats upside down in the air",images/Rabsca.png
+Flittle,Psychic,None,"small Pokémon resembling a bird chick, with a yellow body, large blue eyes with a lavender triangular mark between them, and a small lavender mouth",images/Flittle.png
+Espathra,Psychic,None,tall flightless avian Pokémon resembling an ostrich,images/Espathra.png
+Tinkatink,Fairy,Steel,"short, pink, humanoid Pokémon, with a relatively large head and arms compared to the rest of its body and stumpy toeless feet",images/Tinkatink.png
+Tinkatuff,Fairy,Steel,"pink humanoid Pokémon, with a large head and arms and short, stumpy toeless feet with light pink circles underneath",images/Tinkatuff.png
+Tinkaton,Fairy,Steel,"pink humanoid Pokémon, with large, white arms and short, stumpy toeless feet with light pink circles underneath",images/Tinkaton.png
+Wiglett,Water,None,"long, white Pokémon that seems to be perpetually buried within the earth, leaving only its head and part of its body visible",images/Wiglett.png
+Wugtrio,Water,None,"long, red, three-bodied fish Pokémon that lives in a black spiky rock",images/Wugtrio.png
+Bombirdier,Flying,Dark,white avian Pokémon resembling a stork,images/Bombirdier.png
+Finizen,Water,None,light blue cetacean Pokémon resembling a dolphin,images/Finizen.png
+Palafin,Water,None,cetacean Pokémon resembling a dolphin that can switch between two forms,images/Palafin.png
+Varoom,Steel,Poison,"inorganic, metallic Pokémon, said to be created when an unknown Poison-type Pokémon enters and possesses an unused engine at a scrap-processing factory",images/Varoom.png
+Revavroom,Steel,Poison,inorganic Pokémon resembling a car engine,images/Revavroom.png
+Cyclizar,Dragon,Normal,green reptilian Pokémon resembling a lizard,images/Cyclizar.png
+Orthworm,Steel,None,"long, worm-like Pokémon with a six-segmented metal body",images/Orthworm.png
+Glimmet,Rock,Poison,"conical, flower bud-like Pokémon ",images/Glimmet.png
+Glimmora,Rock,Poison,"conical, flower-like Pokémon ",images/Glimmora.png
+Greavard,Ghost,None,"quadrupedal canine Pokémon whose body is covered in long, shaggy pale grey hair that reaches down to its legs",images/Greavard.png
+Houndstone,Ghost,None,"large, skeletal, canine Pokémon",images/Houndstone.png
+Flamigo,Flying,Fighting,avian Pokémon resembling a flamingo ,images/Flamigo.png
+Cetoddle,Ice,None,"white round cetacean Pokémon with large eyes, a large curved mouth, long fin-like forelimbs, a large tail, and two stubby legs",images/Cetoddle.png
+Cetitan,Ice,None,large cetacean Pokémon ,images/Cetitan.png
+Veluza,Water,Psychic,fishlike Pokémon with a gray body,images/Veluza.png
+Dondozo,Water,None,giant piscine Pokémon,images/Dondozo.png
+Tatsugiri,Dragon,Water,"small, piscine, dragon Pokémon that comes in three forms",images/Tatsugiri.png
+Annihilape,Fighting,Ghost,simian Pokémon with a round body that is situated on two thin legs with black shackles around its ankles,images/Annihilape.png
+Clodsire,Poison,Ground,"quadrupedal, amphibious Pokémon , with a rounded body that is dark brown on the top and light brown on the bottom, forming a wave pattern in the middle",images/Clodsire.png
+Farigiraf,Normal,Psychic,quadrupedal giraffine Pokémon,images/Farigiraf.png
+Dudunsparce,Normal,None,"serpentine Pokémon that looks nearly identical to its pre-Evolution, Dunsparce ",images/Dudunsparce.png
+Kingambit,Dark,Steel,humanoid Pokémon whose appearance resembles a samurai,images/Kingambit.png
+Great Tusk,Ground,Fighting,a large gray proboscidean Pokémon ,images/Great_Tusk.png
+Scream Tail,Fairy,Psychic,a pink Pokémon with a spherical body,images/Scream_Tail.png
+Brute Bonnet,Grass,Dark,"a mushroom-like Pokémon with large caps on its head and arms that resemble modern Poké Balls (despite being from the ancient past), pink lips with a jagged appearance, four stumpy brownish legs, and a tail",images/Brute_Bonnet.png
+Flutter Mane,Ghost,Fairy,"a dark bluish-green, ghost-like Pokémon ",images/Flutter_Mane.png
+Slither Wing,Bug,Fighting,"a large, moth-like Pokémon with four legs",images/Slither_Wing.png
+Sandy Shocks,Electric,Ground,"a seemingly metallic Pokémon with a body composed of three units that resemble ancient versions of Magnemite , all of which have yellow eyes",images/Sandy_Shocks.png
+Iron Treads,Ground,Steel,a quadrupedal Pokémon with a spherical gray metallic body and a black underbelly,images/Iron_Treads.png
+Iron Bundle,Ice,Water,a red Pokémon resembling a robotic bird,images/Iron_Bundle.png
+Iron Hands,Fighting,Electric,"a large, bulky cyborg Pokémon that looks like a futuristic sumo wrestler",images/Iron_Hands.png
+Iron Jugulis,Dark,Flying,"a three-headed, mechanical, draconic Pokémon with six thin, pointed black wings with visible joints",images/Iron_Jugulis.png
+Iron Moth,Fire,Poison,"very similar to Volcarona in appearance, resembling a robotic moth",images/Iron_Moth.png
+Iron Thorns,Rock,Electric,"a large, bipedal, robotic dinosaur-like Pokémon with green metallic armor plating covering its body and limbs",images/Iron_Thorns.png
+Frigibax,Dragon,Ice,"stout, gray, bipedal reptilian Pokémon",images/Frigibax.png
+Arctibax,Dragon,Ice,"bluish gray theropod -like Pokémon, with a jagged light blue pattern on its underside, a medium-sized tail, and a large, triangular, dark gray dorsal fin on its back",images/Arctibax.png
+Baxcalibur,Dragon,Ice,"large, theropod -like Pokémon whose body is predominantly navy blue in color",images/Baxcalibur.png
+Gimmighoul,Ghost,None,"small, blue-gray, metallic, bipedal Pokémon, with bands of two thin black stripes present around its torso and between its gold, circular eyes",images/Gimmighoul.png
+Gholdengo,Steel,Ghost,"bipedal humanoid Pokémon whose body is composed of 1,000 Gimmighoul Coins stacked together, giving it a golden, cylindrical appearance",images/Gholdengo.png
+Wo-Chien,Dark,Grass,snail-like Pokémon comprising a dark-green mossy form covered in dead green and yellow leaves,images/Wo-Chien.png
+Chien-Pao,Dark,Ice,"quadrupedal, pantherine Pokémon with an elongated body composed of snow",images/Chien-Pao.png
+Ting-Lu,Dark,Ground,large Pokémon resembling a cloven-hoofed mammal such as a deer or a moose,images/Ting-Lu.png
+Chi-Yu,Dark,Fire,fish-like Pokémon,images/Chi-Yu.png
+Roaring Moon,Dragon,Dark,"a quadrupedal, draconic Pokémon with a long, tapering tail",images/Roaring_Moon.png
+Iron Valiant,Fairy,Fighting,"a mechanical, bipedal Pokémon whose appearance retains numerous visual traits from both Gardevoir and Gallade",images/Iron_Valiant.png
+Koraidon,Fighting,Dragon,"large, reptilian Pokémon primarily covered in scarlet feathers with white accents on its cheeks, upper body, thighs, and tail",images/Koraidon.png
+Miraidon,Electric,Dragon,"large, robotic, reptilian Pokémon with a primarily metallic, violet body",images/Miraidon.png
+Walking Wake,Water,Dragon,"a large, bipedal, theropod dinosaur Pokémon with white, diamond-shaped markings",images/Walking_Wake.png
+Iron Leaves,Grass,Psychic,"a mechanical Pokémon that resembles a futuristic stag or antelope -like, quadrupedal that is primarily green and grey",images/Iron_Leaves.png
+Dipplin,Grass,Dragon,worm-like Pokémon that lives inside an apple,images/Dipplin.png
+Poltchageist,Grass,Ghost,Pokémon made of matcha tea powder that inhabits a tea caddy ,images/Poltchageist.png
+Sinistcha,Grass,Ghost,Pokémon made of matcha tea,images/Sinistcha.png
+Okidogi,Poison,Fighting,"bulky, bipedal canine Pokémon, with broad shoulders, pointy ears, and a large, fluffy tail",images/Okidogi.png
+Munkidori,Poison,Psychic,"blue simian Pokémon with long black fur covering most of its body, except for its face, hands, feet, and part of its chest, the latter forming an arrowhead pattern",images/Munkidori.png
+Fezandipiti,Poison,Fairy,"avian Pokémon with a small head, a short beak with a magenta tip, and a long neck and legs",images/Fezandipiti.png
+Ogerpon,Grass,None,"predominantly green, humanoid Pokémon ",images/Ogerpon.png
+Archaludon,Steel,Dragon,"tall, metallic, bipedal dinosaur-like Pokémon with an angular, cuboid body bent at its chest and hips",images/Archaludon.png
+Hydrapple,Grass,Dragon,"Pokémon composed of seven symbiotic creatures known as ""syrpents"" living within an apple-shaped structure completely made of red syrup",images/Hydrapple.png
+Gouging Fire,Fire,Dragon,a massive lion ceratopsian hybrid Pokémon with some mastiff qualities,images/Gouging_Fire.png
+Raging Bolt,Electric,Dragon,"a massive quadrupedal, yellow, sauropod -like Pokémon with feline features",images/Raging_Bolt.png
+Iron Boulder,Rock,Psychic,"a spherical, bull-like Pokémon coated in a reflective metal",images/Iron_Boulder.png
+Iron Crown,Steel,Psychic,an armored turquoise Pokémon resembling a robotic goat ,images/Iron_Crown.png
+Terapagos,Normal,None,"reptilian , turtle-like Pokémon with an indigo body and strong crystalline motifs present in all of its forms",images/Terapagos.png
+Pecharunt,Poison,Ghost,small Pokémon resembling a piece of mochi ,images/Pecharunt.png

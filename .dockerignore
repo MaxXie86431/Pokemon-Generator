@@ -1,0 +1,10 @@
+diff/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.git/
+.DS_Store
+lora_images/
+images/
+*.csv
